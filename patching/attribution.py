@@ -677,19 +677,22 @@ def _pe_ig_2(
         metric.backward()
 
         for submodule in steer_submodules:
-            grad_in = input_acts[submodule].grad.detach().cpu()
-            grad_out = output_acts[submodule].grad.detach().cpu()
+            in_t = getattr(input_acts[submodule], "value", input_acts[submodule])
+            out_t = getattr(output_acts[submodule], "value", output_acts[submodule])
+            grad_in = in_t.grad.detach().cpu()
+            grad_out = out_t.grad.detach().cpu()
             add_to_dict(accumulated_in_grads, submodule, grad_in)
             add_to_dict(accumulated_out_grads, submodule, grad_out)
             
             if submodule.is_attn:
                 for l in 'qkv':
-                    l_grad = qkv_proj_acts[submodule][l].grad
+                    qkv_t = getattr(qkv_proj_acts[submodule][l], "value", qkv_proj_acts[submodule][l])
+                    l_grad = qkv_t.grad
                     per_head_in_grad = _compute_per_head_input_grads(submodule, l_grad, l).detach().cpu()
                     add_to_dict(accumulated_qkv_in_grads, submodule, per_head_in_grad, l)
 
                 head_grad = submodule.get_head_grads(
-                    output_acts[submodule].grad
+                    out_t.grad
                 ).detach().cpu()
                 add_to_dict(accumulated_head_out_grads, submodule, head_grad)
 

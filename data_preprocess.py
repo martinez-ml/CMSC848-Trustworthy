@@ -57,7 +57,7 @@ def visualize_token_heatmap(tokens, heatmap_values, tokenizer, prompt_len=0, cma
     norm_values = np.array(heatmap_values, dtype=float)
     vmin, vmax = norm_values.min(), norm_values.max()
     norm_scaled = (norm_values - vmin) / (vmax - vmin + 1e-10)
-    colormap = plt.cm.get_cmap(cmap)
+    colormap = plt.get_cmap(cmap)
 
     def get_color(i):
         if i < prompt_len:

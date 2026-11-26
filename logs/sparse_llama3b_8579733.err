@@ -1,0 +1,160 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:29<00:29, 29.49s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 17.27s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.10s/it]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 183787.97it/s]
+Batches:   0%|          | 0/80 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/80 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+Batches:   0%|          | 0/80 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 346, in <module>
+    nodes, edges, out_grads, in_grads = get_circuit(
+                                        ^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 33, in get_circuit
+    effect_out, steer_submodules = patching_effect(
+                                   ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 764, in patching_effect
+    return _pe_ig_2(inputs, model, steer_vec, layer_idx, submodules, metric_fn, src_intervention_fn, dest_intervention_fn, steps, trapezoidal, save_grads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 548, in _pe_ig_2
+    with t.no_grad(), model.trace(inputs):
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/contexts/interleaving.py", line 96, in __exit__
+    super().__exit__(exc_type, exc_val, exc_tb)
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/contexts/tracer.py", line 25, in __exit__
+    return super().__exit__(exc_type, exc_val, exc_tb)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/contexts/base.py", line 72, in __exit__
+    raise exc_val
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 549, in _pe_ig_2
+    src_intervention_fn(resid_submod, steer_vec)
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 320, in add_steering
+    resid_steer_act = resid_base_act + steer_vec.to(submodule.device)
+                                                    ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/loading_utils.py", line 47, in device
+    return self.submodule.device
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/envoy.py", line 672, in __getattr__
+    attr = getattr(self._module, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1976, in __getattr__
+    raise AttributeError(
+AttributeError: 'LlamaDecoderLayer' object has no attribute 'device'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.06it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.85it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.67it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 154121.41it/s]
+Batches:   0%|          | 0/97 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/97 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+Batches:   0%|          | 0/97 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 346, in <module>
+    nodes, edges, out_grads, in_grads = get_circuit(
+                                        ^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 33, in get_circuit
+    effect_out, steer_submodules = patching_effect(
+                                   ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 764, in patching_effect
+    return _pe_ig_2(inputs, model, steer_vec, layer_idx, submodules, metric_fn, src_intervention_fn, dest_intervention_fn, steps, trapezoidal, save_grads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 548, in _pe_ig_2
+    with t.no_grad(), model.trace(inputs):
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/contexts/interleaving.py", line 96, in __exit__
+    super().__exit__(exc_type, exc_val, exc_tb)
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/contexts/tracer.py", line 25, in __exit__
+    return super().__exit__(exc_type, exc_val, exc_tb)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/contexts/base.py", line 72, in __exit__
+    raise exc_val
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 549, in _pe_ig_2
+    src_intervention_fn(resid_submod, steer_vec)
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 320, in add_steering
+    resid_steer_act = resid_base_act + steer_vec.to(submodule.device)
+                                                    ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/loading_utils.py", line 47, in device
+    return self.submodule.device
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/envoy.py", line 672, in __getattr__
+    attr = getattr(self._module, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1976, in __getattr__
+    raise AttributeError(
+AttributeError: 'LlamaDecoderLayer' object has no attribute 'device'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.10it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.92it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.73it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 196060.95it/s]
+Batches:   0%|          | 0/97 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/97 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/97 [00:02<?, ?it/s]
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 346, in <module>
+    nodes, edges, out_grads, in_grads = get_circuit(
+                                        ^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 33, in get_circuit
+    effect_out, steer_submodules = patching_effect(
+                                   ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 764, in patching_effect
+    return _pe_ig_2(inputs, model, steer_vec, layer_idx, submodules, metric_fn, src_intervention_fn, dest_intervention_fn, steps, trapezoidal, save_grads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 563, in _pe_ig_2
+    with t.no_grad(), model.trace(inputs):
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/contexts/interleaving.py", line 96, in __exit__
+    super().__exit__(exc_type, exc_val, exc_tb)
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/contexts/tracer.py", line 25, in __exit__
+    return super().__exit__(exc_type, exc_val, exc_tb)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/contexts/base.py", line 72, in __exit__
+    raise exc_val
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 564, in _pe_ig_2
+    dest_intervention_fn(resid_submod, steer_vec)
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 320, in add_steering
+    resid_steer_act = resid_base_act + steer_vec.to(submodule.device)
+                                                    ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/loading_utils.py", line 47, in device
+    return self.submodule.device
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/envoy.py", line 672, in __getattr__
+    attr = getattr(self._module, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1976, in __getattr__
+    raise AttributeError(
+AttributeError: 'LlamaDecoderLayer' object has no attribute 'device'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.85it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.68it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 194437.93it/s]
+Batches:   0%|          | 0/80 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/80 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/80 [00:01<?, ?it/s]
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 346, in <module>
+    nodes, edges, out_grads, in_grads = get_circuit(
+                                        ^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 33, in get_circuit
+    effect_out, steer_submodules = patching_effect(
+                                   ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 764, in patching_effect
+    return _pe_ig_2(inputs, model, steer_vec, layer_idx, submodules, metric_fn, src_intervention_fn, dest_intervention_fn, steps, trapezoidal, save_grads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 563, in _pe_ig_2
+    with t.no_grad(), model.trace(inputs):
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/contexts/interleaving.py", line 96, in __exit__
+    super().__exit__(exc_type, exc_val, exc_tb)
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/contexts/tracer.py", line 25, in __exit__
+    return super().__exit__(exc_type, exc_val, exc_tb)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/contexts/base.py", line 72, in __exit__
+    raise exc_val
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 564, in _pe_ig_2
+    dest_intervention_fn(resid_submod, steer_vec)
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 320, in add_steering
+    resid_steer_act = resid_base_act + steer_vec.to(submodule.device)
+                                                    ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/loading_utils.py", line 47, in device
+    return self.submodule.device
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/envoy.py", line 672, in __getattr__
+    attr = getattr(self._module, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1976, in __getattr__
+    raise AttributeError(
+AttributeError: 'LlamaDecoderLayer' object has no attribute 'device'
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <module>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <listcomp>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+                                   ^^^^^^^^^^^^
+NameError: name 'circuits_dir' is not defined. Did you mean: 'circuit_dir1'?

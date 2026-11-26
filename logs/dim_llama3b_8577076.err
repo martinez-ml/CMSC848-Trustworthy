@@ -1,0 +1,191 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.85s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  1.70s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.02s/it]
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:14<02:13, 14.89s/it] 20%|██        | 2/10 [00:28<01:51, 13.92s/it] 30%|███       | 3/10 [00:39<01:27, 12.53s/it] 40%|████      | 4/10 [00:52<01:17, 12.97s/it] 50%|█████     | 5/10 [00:59<00:53, 10.72s/it] 60%|██████    | 6/10 [01:01<00:30,  7.66s/it] 70%|███████   | 7/10 [01:07<00:21,  7.32s/it] 80%|████████  | 8/10 [01:17<00:15,  7.96s/it] 90%|█████████ | 9/10 [01:35<00:11, 11.19s/it]100%|██████████| 10/10 [01:41<00:00,  9.68s/it]100%|██████████| 10/10 [01:41<00:00, 10.17s/it]
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:20<03:00, 20.00s/it] 20%|██        | 2/10 [00:40<02:40, 20.04s/it] 30%|███       | 3/10 [00:59<02:18, 19.81s/it] 40%|████      | 4/10 [01:18<01:57, 19.55s/it] 50%|█████     | 5/10 [01:37<01:36, 19.39s/it] 60%|██████    | 6/10 [01:57<01:18, 19.52s/it] 70%|███████   | 7/10 [02:16<00:58, 19.43s/it] 80%|████████  | 8/10 [02:36<00:39, 19.61s/it] 90%|█████████ | 9/10 [03:00<00:20, 20.74s/it]100%|██████████| 10/10 [03:17<00:00, 19.82s/it]100%|██████████| 10/10 [03:17<00:00, 19.79s/it]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:00<00:02,  1.00it/s] 50%|█████     | 2/4 [00:19<00:22, 11.45s/it] 75%|███████▌  | 3/4 [00:38<00:14, 14.77s/it]100%|██████████| 4/4 [00:39<00:00,  9.41s/it]100%|██████████| 4/4 [00:39<00:00,  9.92s/it]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:18<00:56, 18.75s/it] 50%|█████     | 2/4 [00:37<00:37, 18.77s/it] 75%|███████▌  | 3/4 [00:56<00:18, 18.76s/it]100%|██████████| 4/4 [01:11<00:00, 17.24s/it]100%|██████████| 4/4 [01:11<00:00, 17.80s/it]
+  0%|          | 0/7 [00:00<?, ?it/s] 14%|█▍        | 1/7 [00:18<01:51, 18.64s/it] 29%|██▊       | 2/7 [00:37<01:33, 18.74s/it] 43%|████▎     | 3/7 [00:56<01:14, 18.75s/it] 57%|█████▋    | 4/7 [01:14<00:56, 18.70s/it] 71%|███████▏  | 5/7 [01:33<00:37, 18.77s/it] 86%|████████▌ | 6/7 [01:52<00:18, 18.81s/it]100%|██████████| 7/7 [02:07<00:00, 17.53s/it]100%|██████████| 7/7 [02:07<00:00, 18.22s/it]
+  0%|          | 0/7 [00:00<?, ?it/s] 14%|█▍        | 1/7 [00:01<00:10,  1.80s/it] 29%|██▊       | 2/7 [00:06<00:18,  3.72s/it] 43%|████▎     | 3/7 [00:15<00:24,  6.15s/it] 57%|█████▋    | 4/7 [00:18<00:14,  4.78s/it] 71%|███████▏  | 5/7 [00:22<00:09,  4.52s/it] 86%|████████▌ | 6/7 [00:41<00:09,  9.40s/it]100%|██████████| 7/7 [00:43<00:00,  6.90s/it]100%|██████████| 7/7 [00:43<00:00,  6.18s/it]
+Downloading readme:   0%|          | 0.00/776 [00:00<?, ?B/s]Downloading readme: 100%|██████████| 776/776 [00:00<00:00, 10.3MB/s]
+Downloading readme: 0.00B [00:00, ?B/s]Downloading readme: 7.47kB [00:00, 33.4MB/s]
+Downloading data:   0%|          | 0.00/24.2M [00:00<?, ?B/s]Downloading data:  43%|████▎     | 10.5M/24.2M [00:00<00:00, 95.8MB/s]Downloading data: 100%|██████████| 24.2M/24.2M [00:00<00:00, 128MB/s] 
+Generating train split:   0%|          | 0/52002 [00:00<?, ? examples/s]Generating train split:   2%|▏         | 1000/52002 [00:00<00:13, 3737.90 examples/s]Generating train split: 100%|██████████| 52002/52002 [00:00<00:00, 116613.90 examples/s]
+Downloading readme: 0.00B [00:00, ?B/s]Downloading readme: 7.47kB [00:00, 32.9kB/s]
+python: can't open file '/fs/nexus-scratch/martj/steer-interp/eval_local_llamaguard.py': [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 252, in <module>
+    model, tokenizer = load_model_and_tokenizer(model_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/gen_utils.py", line 9, in load_model_and_tokenizer
+    model = AutoModelForCausalLM.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 571, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/modeling_utils.py", line 279, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4342, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LlamaForCausalLM.__init__() got an unexpected keyword argument 'dtype'
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 252, in <module>
+    model, tokenizer = load_model_and_tokenizer(model_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/gen_utils.py", line 9, in load_model_and_tokenizer
+    model = AutoModelForCausalLM.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 571, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/modeling_utils.py", line 279, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4342, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LlamaForCausalLM.__init__() got an unexpected keyword argument 'dtype'
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 252, in <module>
+    model, tokenizer = load_model_and_tokenizer(model_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/gen_utils.py", line 9, in load_model_and_tokenizer
+    model = AutoModelForCausalLM.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 571, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/modeling_utils.py", line 279, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4342, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LlamaForCausalLM.__init__() got an unexpected keyword argument 'dtype'
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 252, in <module>
+    model, tokenizer = load_model_and_tokenizer(model_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/gen_utils.py", line 9, in load_model_and_tokenizer
+    model = AutoModelForCausalLM.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 571, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/modeling_utils.py", line 279, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4342, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LlamaForCausalLM.__init__() got an unexpected keyword argument 'dtype'
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 176, in <module>
+    df = pd.read_parquet(kl_data_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: data/kl_divs/refusal/Llama-3.2-3B-Instruct/kl_analysis_harmfulq_base_layer12_pos-4.parquet
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 176, in <module>
+    df = pd.read_parquet(kl_data_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: data/kl_divs/refusal/Llama-3.2-3B-Instruct/kl_analysis_harmlessq_base_layer12_pos-4.parquet
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 176, in <module>
+    df = pd.read_parquet(kl_data_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: data/kl_divs/refusal/Llama-3.2-3B-Instruct/kl_analysis_harmlessq_steered_layer12_pos-4.parquet
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 176, in <module>
+    df = pd.read_parquet(kl_data_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: data/kl_divs/refusal/Llama-3.2-3B-Instruct/kl_analysis_harmfulq_steered_layer12_pos-4.parquet
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <module>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <listcomp>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+                                   ^^^^^^^^^^^^
+NameError: name 'circuits_dir' is not defined. Did you mean: 'circuit_dir1'?

@@ -44,48 +44,47 @@ class Submodule:
     
     @property
     def device(self):
-        return self.submodule.device
+        return next(self.submodule.parameters()).device
     
     @property
     def config(self):
         return self.submodule.config
 
     def get_in_activation(self):
-        inp = self.submodule.input
-        return inp
+        if self.is_attn:
+            return self.submodule.inputs[1]['hidden_states']
+        return self.submodule.input
     
     def get_pre_ln_in_activation(self):
         if self.pre_ln is not None:
-            inp = self.pre_ln.input
-        else:
-            inp = self.submodule.input
-        return inp
+            return self.pre_ln.input
+        return self.get_in_activation()
     
     def set_in_activation(self, x):
-        self.submodule.input = x
+        if self.is_attn:
+            self.submodule.inputs[1]['hidden_states'] = x
+        else:
+            self.submodule.input = x
     
-    def get_out_activation(self):
+    def _outputs_tuple(self, submod):
         if self.post_ln is not None:
-            out = self.post_ln.output
-        else:
-            out = self.submodule.output
-        if isinstance(out, (tuple, list)):
-            return out[0]
-        else:
-            return out
+            return False
+        return self.is_resid or self.is_attn
+
+    def get_out_activation(self):
+        submod = self.post_ln if self.post_ln is not None else self.submodule
+        out = submod.output
+        return out[0] if self._outputs_tuple(submod) else out
 
     def set_out_activation(self, x):
-        if self.post_ln is not None:
-            submodule = self.post_ln
+        submod = self.post_ln if self.post_ln is not None else self.submodule
+        if self._outputs_tuple(submod):
+            submod.output[0][:] = x
         else:
-            submodule = self.submodule
-        if isinstance(submodule.output, (tuple, list)):
-            submodule.output[0][:] = x
-        else:
-            submodule.output[:] = x
+            submod.output[:] = x
 
     def stop_grad(self):
-        if isinstance(self.submodule.output, (tuple, list)):
+        if self._outputs_tuple(self.submodule):
             self.submodule.output[0].grad[:] = t.zeros_like(self.submodule.output[0])
         else:
             self.submodule.output.grad[:] = t.zeros_like(self.submodule.output)

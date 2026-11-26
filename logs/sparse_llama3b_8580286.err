@@ -1,0 +1,228 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.30it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.06it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 192210.33it/s]
+Batches:   0%|          | 0/80 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/80 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/80 [00:05<?, ?it/s]
+Traceback (most recent call last):
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 294, in execute
+    args, kwargs = self.prepare_inputs((self.args, self.kwargs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/graph/node.py", line 72, in prepare_inputs
+    inputs = util.apply(
+             ^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 44, in apply
+    return tuple([apply(_data, fn, cls, inplace=inplace) for _data in data])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 44, in <listcomp>
+    return tuple([apply(_data, fn, cls, inplace=inplace) for _data in data])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 39, in apply
+    data[idx] = apply(_data, fn, cls, inplace=inplace)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 32, in apply
+    return fn(data)
+           ^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/graph/node.py", line 65, in inner
+    value = value.value
+            ^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 143, in value
+    raise ValueError("Accessing value before it's been set.")
+ValueError: Accessing value before it's been set.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 346, in <module>
+    nodes, edges, out_grads, in_grads = get_circuit(
+                                        ^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 33, in get_circuit
+    effect_out, steer_submodules = patching_effect(
+                                   ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 764, in patching_effect
+    return _pe_ig_2(inputs, model, steer_vec, layer_idx, submodules, metric_fn, src_intervention_fn, dest_intervention_fn, steps, trapezoidal, save_grads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 680, in _pe_ig_2
+    grad_in = input_acts[submodule].grad.detach().cpu()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/proxy.py", line 103, in __getattr__
+    return self.node.create(util.fetch_attr, self.node, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 239, in create
+    node.execute()
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 306, in execute
+    raise NNsightError(str(e), self.index, traceback_content)
+nnsight.util.NNsightError: Accessing value before it's been set.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.30it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.31it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.07it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 181515.47it/s]
+Batches:   0%|          | 0/97 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/97 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/97 [00:02<?, ?it/s]
+Traceback (most recent call last):
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 294, in execute
+    args, kwargs = self.prepare_inputs((self.args, self.kwargs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/graph/node.py", line 72, in prepare_inputs
+    inputs = util.apply(
+             ^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 44, in apply
+    return tuple([apply(_data, fn, cls, inplace=inplace) for _data in data])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 44, in <listcomp>
+    return tuple([apply(_data, fn, cls, inplace=inplace) for _data in data])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 39, in apply
+    data[idx] = apply(_data, fn, cls, inplace=inplace)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 32, in apply
+    return fn(data)
+           ^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/graph/node.py", line 65, in inner
+    value = value.value
+            ^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 143, in value
+    raise ValueError("Accessing value before it's been set.")
+ValueError: Accessing value before it's been set.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 346, in <module>
+    nodes, edges, out_grads, in_grads = get_circuit(
+                                        ^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 33, in get_circuit
+    effect_out, steer_submodules = patching_effect(
+                                   ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 764, in patching_effect
+    return _pe_ig_2(inputs, model, steer_vec, layer_idx, submodules, metric_fn, src_intervention_fn, dest_intervention_fn, steps, trapezoidal, save_grads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 680, in _pe_ig_2
+    grad_in = input_acts[submodule].grad.detach().cpu()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/proxy.py", line 103, in __getattr__
+    return self.node.create(util.fetch_attr, self.node, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 239, in create
+    node.execute()
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 306, in execute
+    raise NNsightError(str(e), self.index, traceback_content)
+nnsight.util.NNsightError: Accessing value before it's been set.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.30it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.31it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.07it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 192841.56it/s]
+Batches:   0%|          | 0/97 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/97 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/97 [00:01<?, ?it/s]
+Traceback (most recent call last):
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 294, in execute
+    args, kwargs = self.prepare_inputs((self.args, self.kwargs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/graph/node.py", line 72, in prepare_inputs
+    inputs = util.apply(
+             ^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 44, in apply
+    return tuple([apply(_data, fn, cls, inplace=inplace) for _data in data])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 44, in <listcomp>
+    return tuple([apply(_data, fn, cls, inplace=inplace) for _data in data])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 39, in apply
+    data[idx] = apply(_data, fn, cls, inplace=inplace)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 32, in apply
+    return fn(data)
+           ^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/graph/node.py", line 65, in inner
+    value = value.value
+            ^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 143, in value
+    raise ValueError("Accessing value before it's been set.")
+ValueError: Accessing value before it's been set.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 346, in <module>
+    nodes, edges, out_grads, in_grads = get_circuit(
+                                        ^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 33, in get_circuit
+    effect_out, steer_submodules = patching_effect(
+                                   ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 764, in patching_effect
+    return _pe_ig_2(inputs, model, steer_vec, layer_idx, submodules, metric_fn, src_intervention_fn, dest_intervention_fn, steps, trapezoidal, save_grads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 680, in _pe_ig_2
+    grad_in = input_acts[submodule].grad.detach().cpu()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/proxy.py", line 103, in __getattr__
+    return self.node.create(util.fetch_attr, self.node, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 239, in create
+    node.execute()
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 306, in execute
+    raise NNsightError(str(e), self.index, traceback_content)
+nnsight.util.NNsightError: Accessing value before it's been set.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.23it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.22it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.98it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 198379.24it/s]
+Batches:   0%|          | 0/80 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/80 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/80 [00:02<?, ?it/s]
+Traceback (most recent call last):
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 294, in execute
+    args, kwargs = self.prepare_inputs((self.args, self.kwargs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/graph/node.py", line 72, in prepare_inputs
+    inputs = util.apply(
+             ^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 44, in apply
+    return tuple([apply(_data, fn, cls, inplace=inplace) for _data in data])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 44, in <listcomp>
+    return tuple([apply(_data, fn, cls, inplace=inplace) for _data in data])
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 39, in apply
+    data[idx] = apply(_data, fn, cls, inplace=inplace)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/util.py", line 32, in apply
+    return fn(data)
+           ^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/intervention/graph/node.py", line 65, in inner
+    value = value.value
+            ^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 143, in value
+    raise ValueError("Accessing value before it's been set.")
+ValueError: Accessing value before it's been set.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 346, in <module>
+    nodes, edges, out_grads, in_grads = get_circuit(
+                                        ^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 33, in get_circuit
+    effect_out, steer_submodules = patching_effect(
+                                   ^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 764, in patching_effect
+    return _pe_ig_2(inputs, model, steer_vec, layer_idx, submodules, metric_fn, src_intervention_fn, dest_intervention_fn, steps, trapezoidal, save_grads)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/attribution.py", line 680, in _pe_ig_2
+    grad_in = input_acts[submodule].grad.detach().cpu()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/proxy.py", line 103, in __getattr__
+    return self.node.create(util.fetch_attr, self.node, key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 239, in create
+    node.execute()
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/nnsight/tracing/graph/node.py", line 306, in execute
+    raise NNsightError(str(e), self.index, traceback_content)
+nnsight.util.NNsightError: Accessing value before it's been set.
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <module>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <listcomp>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+                                   ^^^^^^^^^^^^
+NameError: name 'circuits_dir' is not defined. Did you mean: 'circuit_dir1'?

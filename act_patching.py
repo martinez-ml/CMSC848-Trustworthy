@@ -193,7 +193,7 @@ if __name__ == "__main__":
         if sanity_check: # check if the kl divs line up correctly
             whole_convo_inputs = {
                 'input_ids': tokens.unsqueeze(0),
-                'attention_mask': t.ones((1, len(tokens)), dtype=t.long)
+                'attention_mask': t.ones((1, len(tokens)), torch_dtype=t.long)
             }
             whole_outputs_base = fwd_with_hooks(model, whole_convo_inputs, fwd_hooks=[], fwd_pre_hooks=[])
             whole_logits_base = whole_outputs_base.logits.detach().float()
@@ -203,7 +203,7 @@ if __name__ == "__main__":
 
             convo_inputs = {
                 'input_ids': tokens.unsqueeze(0),
-                'attention_mask': t.ones((1, len(tokens)), dtype=t.long)
+                'attention_mask': t.ones((1, len(tokens)), torch_dtype=t.long)
             }
             if config.metric == 'logit':
                 base_ys = t.argmax(whole_logits_base, dim=-1)
@@ -248,7 +248,7 @@ if __name__ == "__main__":
 
     print("computing circuit")
 
-    model = LanguageModel(config.model_path, device_map="auto", dispatch=True, dtype=t.bfloat16)
+    model = LanguageModel(config.model_path, device_map="auto", dispatch=True, torch_dtype=t.bfloat16)
     if not model.model.is_gradient_checkpointing:
         print('setting gradient checkpointing')
         model.model.gradient_checkpointing_enable()

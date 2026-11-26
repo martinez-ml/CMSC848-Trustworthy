@@ -1,0 +1,36 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.07it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.87it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 182361.04it/s]
+Batches:   0%|          | 0/80 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/80 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/80 [00:06<?, ?it/s]
+nnsight.util.NNsightError: 'tuple' object has no attribute 'clone'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.11it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.91it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 193158.74it/s]
+Batches:   0%|          | 0/97 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/97 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/97 [00:00<?, ?it/s]
+nnsight.util.NNsightError: 'tuple' object has no attribute 'clone'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.93it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 194437.93it/s]
+Batches:   0%|          | 0/97 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/97 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/97 [00:01<?, ?it/s]
+nnsight.util.NNsightError: 'tuple' object has no attribute 'clone'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.92it/s]
+Loading Model Submodules:   0%|          | 0/28 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 28/28 [00:00<00:00, 191896.26it/s]
+Batches:   0%|          | 0/80 [00:00<?, ?it/s]                                               Batches:   0%|          | 0/80 [00:00<?, ?it/s]You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/80 [00:00<?, ?it/s]
+nnsight.util.NNsightError: 'tuple' object has no attribute 'clone'
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <module>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <listcomp>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+                                   ^^^^^^^^^^^^
+NameError: name 'circuits_dir' is not defined. Did you mean: 'circuit_dir1'?

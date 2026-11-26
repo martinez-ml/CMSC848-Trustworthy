@@ -3,11 +3,11 @@ import numpy as np
 from transformers import AutoModelForCausalLM, AutoTokenizer
 import os
 
-PROJECT_DIR = "/nfshomes/scheng03/steer-interp"
+PROJECT_DIR = "/fs/nexus-scratch/martj/steer-interp"
 
-def load_model_and_tokenizer(model_name: str, device_map: str = "auto", revision: str = "main", dtype=torch.bfloat16):
+def load_model_and_tokenizer(model_name: str, device_map: str = "auto", revision: str = "main", torch_dtype=torch.bfloat16):
     model = AutoModelForCausalLM.from_pretrained(
-        model_name, device_map=device_map, dtype=dtype, revision=revision
+        model_name, device_map=device_map, torch_dtype=torch_dtype, revision=revision
     ).eval()
     if not model.model.is_gradient_checkpointing:
         print('setting gradient checkpointing')
