@@ -1,0 +1,8 @@
+{
+    "names": [
+        "steer-interp-results/circuits/gemma-2-2b-it/ig2_dim_logit_steer_harmless/patching_results.pt",
+        "steer-interp-results/circuits/gemma-2-2b-it/ig2_dim_logit_steer_harmful/patching_results.pt",
+        "steer-interp-results/circuits/gemma-2-2b-it/ig2_dim_logit_base_harmless/patching_results.pt",
+        "steer-interp-results/circuits/gemma-2-2b-it/ig2_dim_logit_base_harmful/patching_results.pt"
+    ]
+}

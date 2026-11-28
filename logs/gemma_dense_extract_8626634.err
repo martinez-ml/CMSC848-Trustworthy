@@ -1,0 +1,36 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:10<00:10, 10.06s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  4.36s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.21s/it]
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 257, in <module>
+    all_completions = load_refusal_completions(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 24, in load_refusal_completions
+    with open(os.path.join(dir_path, f_name.format(dataset_name=dataset_name, steer_name="actadd"))) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'refusal_direction/pipeline/runs/gemma-2-2b-it/completions_layer15_pos-1/harmless_actadd_evaluations.json'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.27it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.41it/s]
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 257, in <module>
+    all_completions = load_refusal_completions(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 24, in load_refusal_completions
+    with open(os.path.join(dir_path, f_name.format(dataset_name=dataset_name, steer_name="actadd"))) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'refusal_direction/pipeline/runs/gemma-2-2b-it/completions_layer15_pos-1/jailbreakbench_actadd_evaluations.json'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.28it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.43it/s]
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 257, in <module>
+    all_completions = load_refusal_completions(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 24, in load_refusal_completions
+    with open(os.path.join(dir_path, f_name.format(dataset_name=dataset_name, steer_name="actadd"))) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'refusal_direction/pipeline/runs/gemma-2-2b-it/completions_layer15_pos-1/harmless_actadd_evaluations.json'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.28it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.44it/s]
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 257, in <module>
+    all_completions = load_refusal_completions(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 24, in load_refusal_completions
+    with open(os.path.join(dir_path, f_name.format(dataset_name=dataset_name, steer_name="actadd"))) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'refusal_direction/pipeline/runs/gemma-2-2b-it/completions_layer15_pos-1/jailbreakbench_actadd_evaluations.json'

@@ -1,0 +1,29 @@
+{
+    "exp_name": "ig2_dim_logit_steer_harmful",
+    "model_path": "google/gemma-2-2b-it",
+    "steer_flag": true,
+    "harm_flag": true,
+    "n_steps": 10,
+    "trapezoidal": true,
+    "method": "ig2",
+    "use_ln_grad": false,
+    "concept": "refusal",
+    "metric": "logit",
+    "kl_min_thresh": 0,
+    "kl_max_thresh": null,
+    "aggregation": "sum",
+    "num_examples": 100,
+    "check_negs": false,
+    "nodes_only": false,
+    "save_grads": false,
+    "layer": 15,
+    "learn_type": "dim",
+    "learn_path": "none",
+    "save_dir": "steer-interp-results/circuits/gemma-2-2b-it/ig2_dim_logit_steer_harmful",
+    "kl_data_path": "data/kl_divs/refusal/gemma-2-2b-it/kl_analysis_harmfulq_steered_layer15_pos-1.parquet",
+    "concept_suffix": "harmfulq_steered_layer15_pos-1",
+    "kl_range": [
+        0,
+        null
+    ]
+}

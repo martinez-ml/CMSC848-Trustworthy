@@ -1,0 +1,80 @@
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 241, in <module>
+    vector, coeff, layer_idx = load_steering_vector(
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 144, in load_steering_vector
+    vector, coeff, layer_idx = _load_refusal_dim_vector(concept, model_path, concept_params, pos, layer_idx, check_best)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 91, in _load_refusal_dim_vector
+    vector = t.load(
+             ^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 1566, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 796, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 777, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'refusal_direction/pipeline/runs/gemma-2-2b-it/direction_layer15_pos-1.pt'
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 241, in <module>
+    vector, coeff, layer_idx = load_steering_vector(
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 144, in load_steering_vector
+    vector, coeff, layer_idx = _load_refusal_dim_vector(concept, model_path, concept_params, pos, layer_idx, check_best)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 91, in _load_refusal_dim_vector
+    vector = t.load(
+             ^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 1566, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 796, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 777, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'refusal_direction/pipeline/runs/gemma-2-2b-it/direction_layer15_pos-1.pt'
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 241, in <module>
+    vector, coeff, layer_idx = load_steering_vector(
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 144, in load_steering_vector
+    vector, coeff, layer_idx = _load_refusal_dim_vector(concept, model_path, concept_params, pos, layer_idx, check_best)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 91, in _load_refusal_dim_vector
+    vector = t.load(
+             ^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 1566, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 796, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 777, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'refusal_direction/pipeline/runs/gemma-2-2b-it/direction_layer15_pos-1.pt'
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/data_preprocess.py", line 241, in <module>
+    vector, coeff, layer_idx = load_steering_vector(
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 144, in load_steering_vector
+    vector, coeff, layer_idx = _load_refusal_dim_vector(concept, model_path, concept_params, pos, layer_idx, check_best)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/utils/data_utils.py", line 91, in _load_refusal_dim_vector
+    vector = t.load(
+             ^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 1566, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 796, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/torch/serialization.py", line 777, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'refusal_direction/pipeline/runs/gemma-2-2b-it/direction_layer15_pos-1.pt'
