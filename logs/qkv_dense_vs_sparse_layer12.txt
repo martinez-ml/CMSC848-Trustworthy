@@ -1,0 +1,56 @@
+
+================ Dense Single-Layer (3072 dims) ================
+  Q     :     190.6189 (27.07%)
+  K     :      63.3955 ( 9.00%)
+  V     :     234.1235 (33.25%)
+  MLP   :     203.0112 (28.83%)
+  Other :      12.9051 ( 1.83%)
+  Q+V Share (all edges)     : 60.33%
+  Q+V Share (within Attn)   : 87.01% | Q/K Ratio: 3.007
+  Direct Layer-12 Outgoing  : Q=53.335, K=15.746, V=62.992, MLP=55.494 | Q+V/Attn: 88.08%
+
+  Layer-by-layer Attn share (Q+V % of Q+K+V):
+    Layer 12 | Q:    2.281 | K:    0.219 | V:    6.863 | MLP:   10.558 | Q+V/Attn:  97.7%
+    Layer 13 | Q:   12.513 | K:    2.538 | V:   16.597 | MLP:   15.408 | Q+V/Attn:  92.0%
+    Layer 14 | Q:   13.966 | K:    3.880 | V:   22.389 | MLP:   14.542 | Q+V/Attn:  90.4%
+    Layer 15 | Q:   14.119 | K:    3.883 | V:   21.366 | MLP:   12.919 | Q+V/Attn:  90.1%
+    Layer 16 | Q:   11.793 | K:    3.595 | V:   13.645 | MLP:   12.344 | Q+V/Attn:  87.6%
+    Layer 17 | Q:    7.576 | K:    2.119 | V:   11.868 | MLP:   11.341 | Q+V/Attn:  90.2%
+    Layer 18 | Q:   10.535 | K:    2.581 | V:   12.282 | MLP:   11.452 | Q+V/Attn:  89.8%
+    Layer 19 | Q:    9.567 | K:    3.050 | V:   14.330 | MLP:   10.775 | Q+V/Attn:  88.7%
+    Layer 20 | Q:    7.936 | K:    2.673 | V:   11.139 | MLP:   12.212 | Q+V/Attn:  87.7%
+    Layer 21 | Q:    7.130 | K:    2.497 | V:   10.411 | MLP:    9.480 | Q+V/Attn:  87.5%
+    Layer 22 | Q:   10.006 | K:    4.968 | V:   12.995 | MLP:    9.887 | Q+V/Attn:  82.2%
+    Layer 23 | Q:   12.063 | K:    4.015 | V:   15.059 | MLP:   11.071 | Q+V/Attn:  87.1%
+    Layer 24 | Q:   12.479 | K:    4.249 | V:   13.709 | MLP:   12.301 | Q+V/Attn:  86.0%
+    Layer 25 | Q:   23.201 | K:    9.747 | V:   14.015 | MLP:   11.296 | Q+V/Attn:  79.2%
+    Layer 26 | Q:   18.644 | K:    7.294 | V:   16.715 | MLP:   15.663 | Q+V/Attn:  82.9%
+    Layer 27 | Q:   16.810 | K:    6.088 | V:   20.741 | MLP:   21.764 | Q+V/Attn:  86.0%
+
+================ Sparse Single-Layer rtol=1.5 (123 dims) ================
+  Q     :     162.4070 (26.47%)
+  K     :      54.8923 ( 8.95%)
+  V     :     202.3805 (32.98%)
+  MLP   :     180.1608 (29.36%)
+  Other :      13.7880 ( 2.25%)
+  Q+V Share (all edges)     : 59.45%
+  Q+V Share (within Attn)   : 86.92% | Q/K Ratio: 2.959
+  Direct Layer-12 Outgoing  : Q=40.154, K=11.422, V=53.344, MLP=41.943 | Q+V/Attn: 89.11%
+
+  Layer-by-layer Attn share (Q+V % of Q+K+V):
+    Layer 12 | Q:    0.422 | K:    0.047 | V:    1.869 | MLP:    6.369 | Q+V/Attn:  98.0%
+    Layer 13 | Q:    9.018 | K:    1.750 | V:   10.610 | MLP:   11.757 | Q+V/Attn:  91.8%
+    Layer 14 | Q:   10.069 | K:    2.638 | V:   18.261 | MLP:   11.896 | Q+V/Attn:  91.5%
+    Layer 15 | Q:   12.305 | K:    3.296 | V:   17.864 | MLP:   11.000 | Q+V/Attn:  90.2%
+    Layer 16 | Q:   10.891 | K:    3.303 | V:   12.061 | MLP:   10.389 | Q+V/Attn:  87.4%
+    Layer 17 | Q:    6.885 | K:    2.054 | V:   10.141 | MLP:    9.653 | Q+V/Attn:  89.2%
+    Layer 18 | Q:    8.859 | K:    2.218 | V:   11.256 | MLP:   10.006 | Q+V/Attn:  90.1%
+    Layer 19 | Q:    8.920 | K:    2.721 | V:   13.967 | MLP:    9.778 | Q+V/Attn:  89.4%
+    Layer 20 | Q:    7.631 | K:    2.583 | V:    9.322 | MLP:   10.766 | Q+V/Attn:  86.8%
+    Layer 21 | Q:    6.521 | K:    2.302 | V:    8.478 | MLP:    8.616 | Q+V/Attn:  86.7%
+    Layer 22 | Q:    8.698 | K:    4.167 | V:   10.705 | MLP:    8.803 | Q+V/Attn:  82.3%
+    Layer 23 | Q:   10.157 | K:    3.592 | V:   13.102 | MLP:    9.715 | Q+V/Attn:  86.6%
+    Layer 24 | Q:   11.179 | K:    3.652 | V:   11.740 | MLP:   10.851 | Q+V/Attn:  86.3%
+    Layer 25 | Q:   18.467 | K:    8.183 | V:   13.334 | MLP:   11.330 | Q+V/Attn:  79.5%
+    Layer 26 | Q:   16.976 | K:    6.629 | V:   16.208 | MLP:   15.344 | Q+V/Attn:  83.3%
+    Layer 27 | Q:   15.408 | K:    5.760 | V:   23.462 | MLP:   23.888 | Q+V/Attn:  87.1%
