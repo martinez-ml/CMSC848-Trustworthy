@@ -1,0 +1,108 @@
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 176, in <module>
+    df = pd.read_parquet(kl_data_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: data/kl_divs/refusal/Llama-3.2-3B-Instruct/kl_analysis_harmfulq_base_vectors/Llama-3.2-3B-Instruct/ig2_dim_logit_rtol=1.5.pt.parquet
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 176, in <module>
+    df = pd.read_parquet(kl_data_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: data/kl_divs/refusal/Llama-3.2-3B-Instruct/kl_analysis_harmlessq_base_vectors/Llama-3.2-3B-Instruct/ig2_dim_logit_rtol=1.5.pt.parquet
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 176, in <module>
+    df = pd.read_parquet(kl_data_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: data/kl_divs/refusal/Llama-3.2-3B-Instruct/kl_analysis_harmlessq_steered_vectors/Llama-3.2-3B-Instruct/ig2_dim_logit_rtol=1.5.pt.parquet
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/act_patching.py", line 176, in <module>
+    df = pd.read_parquet(kl_data_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pandas/io/parquet.py", line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/parquet/core.py", line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/pyarrow/dataset.py", line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: data/kl_divs/refusal/Llama-3.2-3B-Instruct/kl_analysis_harmfulq_steered_vectors/Llama-3.2-3B-Instruct/ig2_dim_logit_rtol=1.5.pt.parquet
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <module>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/fs/nexus-scratch/martj/steer-interp/patching/aggregate_patching.py", line 82, in <listcomp>
+    results = [t.load(os.path.join(circuits_dir, p, 'patching_results.pt'), map_location="cpu") for p in args.result_names]
+                                   ^^^^^^^^^^^^
+NameError: name 'circuits_dir' is not defined. Did you mean: 'circuit_dir1'?
