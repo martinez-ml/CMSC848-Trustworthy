@@ -21,7 +21,7 @@ class SVVNode:
         else:
             post_ln = None
 
-        self.device = attn.device
+        self.device = attn.v_proj.weight.device  # nnsight 0.4 modules have no .device
 
         self.d_model = attn.config.hidden_size
         self.num_kv_groups = attn.config.num_attention_heads // attn.config.num_key_value_heads
@@ -51,7 +51,7 @@ class SVVNode:
         in_v = raw_in_v.float() * ln_stats
         if self.config._name_or_path.startswith('google/gemma-2-'):
             in_v = in_v * (1.0 + self.pre_ln_weight.float())
-        elif self.config._name_or_path.startswith('meta-llama/Llama-3.2-'):
+        elif self.config._name_or_path.startswith(('meta-llama/Llama-3.2-', 'Qwen/Qwen3-')):
             in_v = in_v * self.pre_ln_weight.float()
         return in_v.type_as(raw_in_v)
 
