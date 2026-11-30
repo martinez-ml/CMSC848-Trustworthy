@@ -1,0 +1,318 @@
+{
+    "refusal": {
+        "n_test": 100,
+        "target_effect": 7.5236358642578125,
+        "schemes": {
+            "all": {
+                "alpha": 0.40625,
+                "calibration_matched": true,
+                "effect": {
+                    "estimate": 8.153705743923783,
+                    "ci_low": 7.319367236339487,
+                    "ci_high": 8.999164828900247
+                },
+                "reliable": true,
+                "shares": {
+                    "freeze_qk": {
+                        "estimate": 0.2614389051067967,
+                        "ci_low": 0.22241606242356135,
+                        "ci_high": 0.29995709795845404
+                    },
+                    "freeze_k": {
+                        "estimate": 0.16533441588551112,
+                        "ci_low": 0.13555063692716657,
+                        "ci_high": 0.19584805085503068
+                    },
+                    "freeze_q": {
+                        "estimate": 0.14258954055022877,
+                        "ci_low": 0.11020334957858535,
+                        "ci_high": 0.17389414437352252
+                    },
+                    "no_svv": {
+                        "estimate": 0.7970121735268241,
+                        "ci_low": 0.7772114715356097,
+                        "ci_high": 0.8164524837071154
+                    }
+                },
+                "r": {
+                    "estimate": 0.12974471878260374,
+                    "ci_low": 0.12196479533053935,
+                    "ci_high": 0.1378855435149744
+                },
+                "mass_steer": 0.9999759950349107,
+                "mass_base": 1.0000047620137533,
+                "c_range": 4.427274968102575,
+                "c_range_no_bos": 1.778857092410326
+            },
+            "single": {
+                "alpha": 1.4375,
+                "calibration_matched": true,
+                "effect": {
+                    "estimate": 7.818729115612805,
+                    "ci_low": 6.74029680031538,
+                    "ci_high": 8.939868110686541
+                },
+                "reliable": true,
+                "shares": {
+                    "freeze_qk": {
+                        "estimate": 0.8292475946632234,
+                        "ci_low": 0.7996004520213305,
+                        "ci_high": 0.8568258274389827
+                    },
+                    "freeze_k": {
+                        "estimate": 0.7939077714194194,
+                        "ci_low": 0.7606789085067226,
+                        "ci_high": 0.8251054130864119
+                    },
+                    "freeze_q": {
+                        "estimate": 0.25308010725138386,
+                        "ci_low": 0.22534023222187136,
+                        "ci_high": 0.28244153902566027
+                    },
+                    "no_svv": {
+                        "estimate": 0.9266223267479252,
+                        "ci_low": 0.912674049710469,
+                        "ci_high": 0.9406189952284812
+                    }
+                },
+                "r": {
+                    "estimate": 0.3641719284653664,
+                    "ci_low": 0.35064405117742714,
+                    "ci_high": 0.3784375368077308
+                },
+                "mass_steer": 0.026046034127211896,
+                "mass_base": 0.018761799200274255,
+                "c_range": 4.345196953341365,
+                "c_range_no_bos": 1.7664091789722443
+            },
+            "last": {
+                "alpha": 1.625,
+                "calibration_matched": false,
+                "effect": {
+                    "estimate": 9.725788302123547,
+                    "ci_low": 8.842138611989096,
+                    "ci_high": 10.63451886657998
+                },
+                "reliable": true,
+                "shares": {
+                    "freeze_qk": {
+                        "estimate": 0.39879459707978704,
+                        "ci_low": 0.36739635599025916,
+                        "ci_high": 0.4309678101569715
+                    },
+                    "freeze_k": {
+                        "estimate": 0.06366087754225758,
+                        "ci_low": 0.04561201318217188,
+                        "ci_high": 0.08126353112370165
+                    },
+                    "freeze_q": {
+                        "estimate": 0.11400110972525723,
+                        "ci_low": 0.07510580052085075,
+                        "ci_high": 0.15556196011468315
+                    },
+                    "no_svv": {
+                        "estimate": 0.0490797751322829,
+                        "ci_low": 0.03044503953961301,
+                        "ci_high": 0.06787644474647828
+                    }
+                },
+                "r": {
+                    "estimate": 0.49419532641768454,
+                    "ci_low": 0.48271841733157633,
+                    "ci_high": 0.5057381118908525
+                },
+                "mass_steer": 0.09600649351874987,
+                "mass_base": 0.0615746025989453,
+                "c_range": 4.378907400667668,
+                "c_range_no_bos": 1.7843818376213312
+            }
+        },
+        "tests": {
+            "H1": {
+                "description": "share removed by freeze_qk: single - all",
+                "calibration_matched": true,
+                "estimate": 0.5678086895564267,
+                "ci_low": 0.5194060211275533,
+                "ci_high": 0.6151670909479844,
+                "p_one_sided": 9.999000099990002e-05,
+                "p_holm": 0.0005999400059994001
+            },
+            "H2": {
+                "description": "share removed by freeze_qk: single - last",
+                "calibration_matched": false,
+                "estimate": 0.43045299758343636,
+                "ci_low": 0.3903444708611492,
+                "ci_high": 0.46907003620392235,
+                "p_one_sided": 9.999000099990002e-05,
+                "p_holm": 0.0005999400059994001
+            },
+            "H3": {
+                "description": "median gain shift r: single - all",
+                "calibration_matched": true,
+                "estimate": 0.23442720968276265,
+                "ci_low": 0.22351880926731976,
+                "ci_high": 0.24580808465089649,
+                "p_one_sided": 9.999000099990002e-05,
+                "p_holm": 0.0005999400059994001
+            }
+        }
+    },
+    "nq_swap": {
+        "n_test": 150,
+        "target_effect": 0.1,
+        "schemes": {
+            "all": {
+                "alpha": 0.046875,
+                "calibration_matched": true,
+                "effect": {
+                    "estimate": 0.12375,
+                    "ci_low": 0.10645833333333334,
+                    "ci_high": 0.14166666666666666
+                },
+                "reliable": true,
+                "shares": {
+                    "freeze_qk": {
+                        "estimate": 0.8455387205387206,
+                        "ci_low": 0.7718507791054416,
+                        "ci_high": 0.9182175942739044
+                    },
+                    "freeze_k": {
+                        "estimate": 0.08712121212121204,
+                        "ci_low": -0.02881362532340682,
+                        "ci_high": 0.19290230997548066
+                    },
+                    "freeze_q": {
+                        "estimate": 0.8240740740740741,
+                        "ci_low": 0.7227111715050125,
+                        "ci_high": 0.9220046115890171
+                    },
+                    "no_svv": {
+                        "estimate": 0.436026936026936,
+                        "ci_low": 0.3296073514474353,
+                        "ci_high": 0.5399423076923077
+                    }
+                },
+                "r": {
+                    "estimate": 0.005775019633583725,
+                    "ci_low": 0.005578365054486009,
+                    "ci_high": 0.005994804424815811
+                },
+                "mass_steer": 0.9999995869770646,
+                "mass_base": 0.9999992438840369,
+                "c_range": 4.746386826833089,
+                "c_range_no_bos": 2.1177113650739194
+            },
+            "single": {
+                "alpha": 3.0,
+                "calibration_matched": true,
+                "effect": {
+                    "estimate": 0.11385416666666667,
+                    "ci_low": 0.08208333333333333,
+                    "ci_high": 0.1491692708333333
+                },
+                "reliable": true,
+                "shares": {
+                    "freeze_qk": {
+                        "estimate": 0.7936870997255261,
+                        "ci_low": 0.6816025841444184,
+                        "ci_high": 0.8863645145426443
+                    },
+                    "freeze_k": {
+                        "estimate": -0.5269899359560841,
+                        "ci_low": -0.9574151745115873,
+                        "ci_high": -0.25957460456918385
+                    },
+                    "freeze_q": {
+                        "estimate": 0.6779505946935042,
+                        "ci_low": 0.5429914986715474,
+                        "ci_high": 0.7968273924656903
+                    },
+                    "no_svv": {
+                        "estimate": 1.1235132662397072,
+                        "ci_low": 0.8740844899410541,
+                        "ci_high": 1.518973002994301
+                    }
+                },
+                "r": {
+                    "estimate": 0.2421989184121291,
+                    "ci_low": 0.23614833072448768,
+                    "ci_high": 0.24827896489575504
+                },
+                "mass_steer": 0.009779357893381125,
+                "mass_base": 0.0088391957755165,
+                "c_range": 4.759568883081277,
+                "c_range_no_bos": 2.1311305222908654
+            },
+            "last": {
+                "alpha": 0.1875,
+                "calibration_matched": true,
+                "effect": {
+                    "estimate": 0.07854166666666666,
+                    "ci_low": 0.061453125000000004,
+                    "ci_high": 0.09625
+                },
+                "reliable": true,
+                "shares": {
+                    "freeze_qk": {
+                        "estimate": 0.8362068965517241,
+                        "ci_low": 0.714170966228893,
+                        "ci_high": 0.9568141193921543
+                    },
+                    "freeze_k": {
+                        "estimate": -0.01458885941644561,
+                        "ci_low": -0.1714306478405316,
+                        "ci_high": 0.11311426806232153
+                    },
+                    "freeze_q": {
+                        "estimate": 0.9151193633952255,
+                        "ci_low": 0.8007915551868771,
+                        "ci_high": 1.0370393289328932
+                    },
+                    "no_svv": {
+                        "estimate": 0.0974801061007956,
+                        "ci_low": -0.05227543290043288,
+                        "ci_high": 0.22936833850512672
+                    }
+                },
+                "r": {
+                    "estimate": 0.019535607354094583,
+                    "ci_low": 0.01907790083748599,
+                    "ci_high": 0.020012070689117537
+                },
+                "mass_steer": 0.060259165900448955,
+                "mass_base": 0.060358767749017314,
+                "c_range": 4.748732853531838,
+                "c_range_no_bos": 2.120304074237744
+            }
+        },
+        "tests": {
+            "H1": {
+                "description": "share removed by freeze_qk: single - all",
+                "calibration_matched": true,
+                "estimate": -0.0518516208131945,
+                "ci_low": -0.16714254735643805,
+                "ci_high": 0.04995359734898418,
+                "p_one_sided": 0.8433156684331566,
+                "p_holm": 1.0
+            },
+            "H2": {
+                "description": "share removed by freeze_qk: single - last",
+                "calibration_matched": true,
+                "estimate": -0.042519796826198,
+                "ci_low": -0.18245739291452256,
+                "ci_high": 0.08538549933962325,
+                "p_one_sided": 0.7455254474552545,
+                "p_holm": 1.0
+            },
+            "H3": {
+                "description": "median gain shift r: single - all",
+                "calibration_matched": true,
+                "estimate": 0.23642389877854536,
+                "ci_low": 0.23042506656225303,
+                "ci_high": 0.2424879497300523,
+                "p_one_sided": 9.999000099990002e-05,
+                "p_holm": 0.0005999400059994001
+            }
+        }
+    }
+}

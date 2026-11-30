@@ -1,5 +1,6 @@
 #!/bin/bash
 # run from the repository root: model=... bash scripts/position_steering.sh
+
 set -e
 
 model=${model:-"google/gemma-2-2b-it"}

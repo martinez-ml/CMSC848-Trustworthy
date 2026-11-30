@@ -1,0 +1,5 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.34it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.56it/s]
+Loading Model Submodules:   0%|          | 0/26 [00:00<?, ?it/s]Loading Model Submodules: 100%|██████████| 26/26 [00:00<00:00, 150832.51it/s]
+/nfshomes/martj/miniconda3/envs/sparse/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Batches:   0%|          | 0/4 [00:00<?, ?it/s]Batches:  25%|██▌       | 1/4 [00:04<00:13,  4.34s/it][2026-11-29T18:08:14.862] error: *** JOB 8648607 ON tron53 CANCELLED AT 2026-11-29T18:08:14 DUE to SIGNAL Terminated ***
