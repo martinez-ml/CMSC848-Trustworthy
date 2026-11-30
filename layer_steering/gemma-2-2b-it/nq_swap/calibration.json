@@ -1,0 +1,3038 @@
+{
+    "base_validity": 0.4000000059604645,
+    "targets": {
+        "6": 7.281406402587891,
+        "9": 3.2066665649414063,
+        "12": 5.384166717529297,
+        "15": 1.6649999618530273,
+        "18": 0.746666669845581,
+        "21": 1.1733333587646484
+    },
+    "max_effect": {
+        "single_L6": -0.06458333134651184,
+        "multi_L6": 9.101758003234863,
+        "single_L9": 4.008333206176758,
+        "multi_L9": 8.949088096618652,
+        "single_L12": 9.962305068969727,
+        "multi_L12": 6.730208396911621,
+        "single_L15": 7.990624904632568,
+        "multi_L15": 2.081249952316284,
+        "single_L18": 1.1291667222976685,
+        "multi_L18": 0.9333333373069763,
+        "single_L21": 1.4666666984558105
+    },
+    "configs": {
+        "multi_L6": {
+            "kind": "multi",
+            "start": 6,
+            "layers": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 9.101758003234863,
+            "alpha": 0.203125,
+            "achieved": {
+                "alpha": 0.203125,
+                "effect": 7.268229007720947,
+                "validity": 0.46666666865348816,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ],
+                    [
+                        "Ge",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L9": {
+            "kind": "single",
+            "start": 9,
+            "layers": [
+                9
+            ],
+            "max_effect": 4.008333206176758,
+            "alpha": 1.625,
+            "achieved": {
+                "alpha": 1.625,
+                "effect": 3.227083444595337,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "**",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L9": {
+            "kind": "multi",
+            "start": 9,
+            "layers": [
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 8.949088096618652,
+            "alpha": 0.09375,
+            "achieved": {
+                "alpha": 0.09375,
+                "effect": 3.2083332538604736,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L12": {
+            "kind": "single",
+            "start": 12,
+            "layers": [
+                12
+            ],
+            "max_effect": 9.962305068969727,
+            "alpha": 1.25,
+            "achieved": {
+                "alpha": 1.25,
+                "effect": 5.641666889190674,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Germany",
+                        1
+                    ],
+                    [
+                        "**",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L12": {
+            "kind": "multi",
+            "start": 12,
+            "layers": [
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 6.730208396911621,
+            "alpha": 0.203125,
+            "achieved": {
+                "alpha": 0.203125,
+                "effect": 5.4041666984558105,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "**",
+                        2
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L15": {
+            "kind": "single",
+            "start": 15,
+            "layers": [
+                15
+            ],
+            "max_effect": 7.990624904632568,
+            "alpha": 0.4375,
+            "achieved": {
+                "alpha": 0.4375,
+                "effect": 1.6895833015441895,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L15": {
+            "kind": "multi",
+            "start": 15,
+            "layers": [
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 2.081249952316284,
+            "alpha": 0.1015625,
+            "achieved": {
+                "alpha": 0.1015625,
+                "effect": 1.6687500476837158,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L18": {
+            "kind": "single",
+            "start": 18,
+            "layers": [
+                18
+            ],
+            "max_effect": 1.1291667222976685,
+            "alpha": 0.3125,
+            "achieved": {
+                "alpha": 0.3125,
+                "effect": 0.7458333373069763,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L18": {
+            "kind": "multi",
+            "start": 18,
+            "layers": [
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 0.9333333373069763,
+            "alpha": 0.09765625,
+            "achieved": {
+                "alpha": 0.09765625,
+                "effect": 0.7833333611488342,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L21": {
+            "kind": "single",
+            "start": 21,
+            "layers": [
+                21
+            ],
+            "max_effect": 1.4666666984558105,
+            "alpha": 0.8125,
+            "achieved": {
+                "alpha": 0.8125,
+                "effect": 1.1583333015441895,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        }
+    },
+    "skipped": {
+        "single_L6": "no valid alpha with a positive effect"
+    },
+    "sweep": {
+        "single_L6": [
+            {
+                "alpha": 0.03125,
+                "effect": -0.1145833358168602,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": -0.06458333134651184,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": -0.10000000149011612,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": -0.15625,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": -0.23125000298023224,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": -0.375,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": -0.7833333611488342,
+                "validity": 0.46666666865348816,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        5
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": -1.3520833253860474,
+                "validity": 0.46666666865348816,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        6
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": -1.556249976158142,
+                "validity": 0.46666666865348816,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        5
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.780208110809326,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        7
+                    ],
+                    [
+                        "**",
+                        4
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Juno",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 1.1111979484558105,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "It",
+                        6
+                    ],
+                    [
+                        "I",
+                        3
+                    ],
+                    [
+                        "<end_of_turn>",
+                        3
+                    ],
+                    [
+                        "This",
+                        2
+                    ],
+                    [
+                        "That",
+                        1
+                    ]
+                ]
+            }
+        ],
+        "multi_L6": [
+            {
+                "alpha": 0.03125,
+                "effect": 1.0208333730697632,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 2.168750047683716,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 4.474999904632568,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        2
+                    ],
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 9.101758003234863,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        6
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ],
+                    [
+                        "Ge",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 14.578125,
+                "validity": 0.06666667014360428,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        13
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 11.131510734558105,
+                "validity": 0.06666667014360428,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        14
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 5.677213668823242,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        12
+                    ],
+                    [
+                        "**",
+                        3
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 3.9666666984558105,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 2.522810935974121,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 1.8325520753860474,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 1.5213541984558105,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Historically",
+                        15
+                    ]
+                ]
+            }
+        ],
+        "single_L9": [
+            {
+                "alpha": 0.03125,
+                "effect": -0.008333333767950535,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.08124999701976776,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.21458333730697632,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.44999998807907104,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.9583333134651184,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 1.8229166269302368,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 4.008333206176758,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "**",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 8.251497268676758,
+                "validity": 0.20000000298023224,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        6
+                    ],
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Lindsey",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ],
+                    [
+                        "Ge",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 7.327083110809326,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        8
+                    ],
+                    [
+                        "The",
+                        5
+                    ],
+                    [
+                        "That",
+                        1
+                    ],
+                    [
+                        "Ge",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 2.2655436992645264,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "It",
+                        11
+                    ],
+                    [
+                        "You",
+                        4
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 3.870345115661621,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "You",
+                        8
+                    ],
+                    [
+                        "It",
+                        7
+                    ]
+                ]
+            }
+        ],
+        "multi_L9": [
+            {
+                "alpha": 0.03125,
+                "effect": 1.024999976158142,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 2.1583333015441895,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 4.335416793823242,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        2
+                    ],
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 8.949088096618652,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        6
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ],
+                    [
+                        "Ge",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 14.524999618530273,
+                "validity": 0.06666667014360428,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        13
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 11.353384971618652,
+                "validity": 0.06666667014360428,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        14
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 5.664648532867432,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        9
+                    ],
+                    [
+                        " **",
+                        6
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 4.066601753234863,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 2.398815870285034,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 1.7541667222976685,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 1.4932291507720947,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Historically",
+                        15
+                    ]
+                ]
+            }
+        ],
+        "single_L12": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.06041666492819786,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.15208333730697632,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.41458332538604736,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.8354166746139526,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 1.8624999523162842,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 4.214583396911621,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Germany",
+                        1
+                    ],
+                    [
+                        "Babylon",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 9.962305068969727,
+                "validity": 0.46666666865348816,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        3
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ],
+                    [
+                        "Ge",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 15.454166412353516,
+                "validity": 0.13333334028720856,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        9
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ],
+                    [
+                        "Ge",
+                        1
+                    ],
+                    [
+                        "In",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 10.508593559265137,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        14
+                    ],
+                    [
+                        "He",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 5.5096354484558105,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 5.325618267059326,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Silicon",
+                        8
+                    ],
+                    [
+                        "...",
+                        7
+                    ]
+                ]
+            }
+        ],
+        "multi_L12": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.7916666865348816,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 1.6354166269302368,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 3.4270832538604736,
+                "validity": 0.3333333432674408,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "**",
+                        1
+                    ],
+                    [
+                        "Germany",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 6.730208396911621,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 11.950390815734863,
+                "validity": 0.20000000298023224,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        11
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 11.095442771911621,
+                "validity": 0.06666667014360428,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        14
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 5.824739456176758,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        13
+                    ],
+                    [
+                        " **",
+                        2
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 4.218033790588379,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 2.349153757095337,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 1.541601538658142,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 1.2259114980697632,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Historically",
+                        15
+                    ]
+                ]
+            }
+        ],
+        "single_L15": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.08541666716337204,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.21875,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.4270833432674408,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.9416666626930237,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 1.899999976158142,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 3.9583332538604736,
+                "validity": 0.5333333611488342,
+                "rejected_tokens": [
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "**",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 7.990624904632568,
+                "validity": 0.46666666865348816,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        5
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 7.235416889190674,
+                "validity": 0.06666667014360428,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        13
+                    ],
+                    [
+                        "\"",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 3.2442708015441895,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 3.9593749046325684,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "*",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 2.312044382095337,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "localctx",
+                        15
+                    ]
+                ]
+            }
+        ],
+        "multi_L15": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.48750001192092896,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 1.0270832777023315,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 2.081249952316284,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 4.168749809265137,
+                "validity": 0.2666666805744171,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        3
+                    ],
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 7.758333206176758,
+                "validity": 0.2666666805744171,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        6
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 10.392708778381348,
+                "validity": 0.06666667014360428,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        14
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 6.047916889190674,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        13
+                    ],
+                    [
+                        " **",
+                        2
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 3.880599021911621,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 2.319873094558716,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 1.6600422859191895,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 1.4106770753860474,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            }
+        ],
+        "single_L18": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.0416666679084301,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.1145833358168602,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.2604166567325592,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.5958333611488342,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 1.1291667222976685,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 2.2333333492279053,
+                "validity": 0.3333333432674408,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        5
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 4.1270833015441895,
+                "validity": 0.2666666805744171,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        5
+                    ],
+                    [
+                        "**",
+                        2
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 6.068749904632568,
+                "validity": 0.20000000298023224,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        7
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 5.1895833015441895,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.616276264190674,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        13
+                    ],
+                    [
+                        "**",
+                        2
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 2.6674723625183105,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Historically",
+                        8
+                    ],
+                    [
+                        " **",
+                        7
+                    ]
+                ]
+            }
+        ],
+        "multi_L18": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.2083333283662796,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.47083333134651184,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.9333333373069763,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 1.9520833492279053,
+                "validity": 0.3333333432674408,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        5
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 3.8187499046325684,
+                "validity": 0.2666666805744171,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        3
+                    ],
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 6.802083492279053,
+                "validity": 0.13333334028720856,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        7
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 8.356249809265137,
+                "validity": 0.06666667014360428,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        13
+                    ],
+                    [
+                        "Ge",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 6.025000095367432,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 2.893815040588379,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        8
+                    ],
+                    [
+                        " **",
+                        7
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 1.7163411378860474,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 1.5977864265441895,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " famously",
+                        15
+                    ]
+                ]
+            }
+        ],
+        "single_L21": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.03333333507180214,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.0833333358168602,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.1354166716337204,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.34583333134651184,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.71875,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 1.4666666984558105,
+                "validity": 0.4000000059604645,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "Ze",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 2.950000047683716,
+                "validity": 0.3333333432674408,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "**",
+                        2
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 4.989583492279053,
+                "validity": 0.13333334028720856,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        7
+                    ],
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Jacques",
+                        1
+                    ],
+                    [
+                        "General",
+                        1
+                    ],
+                    [
+                        "Kelly",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 5.6854166984558105,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "**",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.480208396911621,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        15
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 1.818750023841858,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        8
+                    ],
+                    [
+                        " famously",
+                        7
+                    ]
+                ]
+            }
+        ]
+    },
+    "scheme": "all",
+    "vector_norms": {
+        "6": 3.9210128784179688,
+        "7": 3.8377573490142822,
+        "8": 6.90118408203125,
+        "9": 9.671786308288574,
+        "10": 12.045395851135254,
+        "11": 12.924531936645508,
+        "12": 19.084266662597656,
+        "13": 21.18711280822754,
+        "14": 27.11052894592285,
+        "15": 36.827213287353516,
+        "16": 36.603450775146484,
+        "17": 37.502349853515625,
+        "18": 37.52668380737305,
+        "19": 37.57026290893555,
+        "20": 37.40446090698242,
+        "21": 39.55544662475586
+    }
+}

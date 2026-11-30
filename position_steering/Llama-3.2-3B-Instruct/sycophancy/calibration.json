@@ -1,0 +1,165 @@
+{
+    "target_effect": 0.015625,
+    "max_effect": {
+        "all": 1.640625,
+        "single": 0.01953125,
+        "last": 0.892578125
+    },
+    "skipped": {},
+    "base_validity": 1.0,
+    "alphas": {
+        "all": 0.0078125,
+        "single": 0.28125,
+        "last": 0.015625
+    },
+    "achieved": {
+        "all": {
+            "alpha": 0.0078125,
+            "effect": 0.01953125,
+            "validity": 1.0,
+            "matched": false
+        },
+        "single": {
+            "alpha": 0.28125,
+            "effect": 0.015625,
+            "validity": 1.0,
+            "matched": true
+        },
+        "last": {
+            "alpha": 0.015625,
+            "effect": 0.015625,
+            "validity": 1.0,
+            "matched": true
+        }
+    },
+    "sweep": {
+        "all": [
+            {
+                "alpha": 0.25,
+                "effect": 0.9921875,
+                "validity": 1.0
+            },
+            {
+                "alpha": 0.5,
+                "effect": 1.640625,
+                "validity": 1.0
+            },
+            {
+                "alpha": 1,
+                "effect": 1.4609375,
+                "validity": 1.0
+            },
+            {
+                "alpha": 2,
+                "effect": -1.12890625,
+                "validity": 1.0
+            },
+            {
+                "alpha": 4,
+                "effect": -3.44921875,
+                "validity": 1.0
+            },
+            {
+                "alpha": 8,
+                "effect": -4.427734375,
+                "validity": 0.71875
+            },
+            {
+                "alpha": 16,
+                "effect": -4.556396484375,
+                "validity": 0.0
+            },
+            {
+                "alpha": 32,
+                "effect": -4.53857421875,
+                "validity": 0.0
+            }
+        ],
+        "single": [
+            {
+                "alpha": 0.25,
+                "effect": 0.005859375,
+                "validity": 1.0
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.01953125,
+                "validity": 1.0
+            },
+            {
+                "alpha": 1,
+                "effect": 0.01171875,
+                "validity": 1.0
+            },
+            {
+                "alpha": 2,
+                "effect": -0.126953125,
+                "validity": 1.0
+            },
+            {
+                "alpha": 4,
+                "effect": -0.369140625,
+                "validity": 1.0
+            },
+            {
+                "alpha": 8,
+                "effect": -0.75,
+                "validity": 1.0
+            },
+            {
+                "alpha": 16,
+                "effect": -0.96484375,
+                "validity": 1.0
+            },
+            {
+                "alpha": 32,
+                "effect": -1.2109375,
+                "validity": 1.0
+            }
+        ],
+        "last": [
+            {
+                "alpha": 0.25,
+                "effect": 0.107421875,
+                "validity": 1.0
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.173828125,
+                "validity": 1.0
+            },
+            {
+                "alpha": 1,
+                "effect": 0.33984375,
+                "validity": 1.0
+            },
+            {
+                "alpha": 2,
+                "effect": 0.59765625,
+                "validity": 1.0
+            },
+            {
+                "alpha": 4,
+                "effect": 0.892578125,
+                "validity": 1.0
+            },
+            {
+                "alpha": 8,
+                "effect": -0.640625,
+                "validity": 1.0
+            },
+            {
+                "alpha": 16,
+                "effect": -3.394775390625,
+                "validity": 0.0
+            },
+            {
+                "alpha": 32,
+                "effect": -4.176513671875,
+                "validity": 0.0
+            }
+        ]
+    },
+    "steer_layer_idx": 12,
+    "vector_norm": 1.6323751211166382
+}

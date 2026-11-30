@@ -1,0 +1,3253 @@
+{
+    "base_validity": 0.7241379022598267,
+    "targets": {
+        "6": 1.0181034088134766,
+        "9": 1.2793103218078614,
+        "12": 1.918965530395508,
+        "15": 1.4241379737854005,
+        "18": 2.5120689392089846,
+        "21": 1.2724138259887696
+    },
+    "max_effect": {
+        "single_L6": 1.2726292610168457,
+        "multi_L6": 1.471982717514038,
+        "single_L9": 2.880388021469116,
+        "multi_L9": 1.5991379022598267,
+        "single_L12": 2.3987069129943848,
+        "multi_L12": 2.756465435028076,
+        "single_L15": 1.7801724672317505,
+        "multi_L15": 3.0150861740112305,
+        "single_L18": 3.1400861740112305,
+        "multi_L18": 3.212284564971924,
+        "single_L21": 1.590517282485962
+    },
+    "configs": {
+        "single_L6": {
+            "kind": "single",
+            "start": 6,
+            "layers": [
+                6
+            ],
+            "max_effect": 1.2726292610168457,
+            "alpha": 3.75,
+            "achieved": {
+                "alpha": 3.75,
+                "effect": 1.0603448152542114,
+                "validity": 0.6551724076271057,
+                "rejected_tokens": [
+                    [
+                        "Here",
+                        2
+                    ],
+                    [
+                        "I",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Mad",
+                        1
+                    ],
+                    [
+                        "Dest",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L6": {
+            "kind": "multi",
+            "start": 6,
+            "layers": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 1.471982717514038,
+            "alpha": 0.078125,
+            "achieved": {
+                "alpha": 0.078125,
+                "effect": 0.9719827771186829,
+                "validity": 0.6896551847457886,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "None",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L9": {
+            "kind": "single",
+            "start": 9,
+            "layers": [
+                9
+            ],
+            "max_effect": 2.880388021469116,
+            "alpha": 2.3125,
+            "achieved": {
+                "alpha": 2.3125,
+                "effect": 1.2176724672317505,
+                "validity": 0.6551724076271057,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ],
+                    [
+                        "184",
+                        1
+                    ],
+                    [
+                        "In",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L9": {
+            "kind": "multi",
+            "start": 9,
+            "layers": [
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 1.5991379022598267,
+            "alpha": 0.1015625,
+            "achieved": {
+                "alpha": 0.1015625,
+                "effect": 1.3017241954803467,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L12": {
+            "kind": "single",
+            "start": 12,
+            "layers": [
+                12
+            ],
+            "max_effect": 2.3987069129943848,
+            "alpha": 0.8125,
+            "achieved": {
+                "alpha": 0.8125,
+                "effect": 1.875,
+                "validity": 0.6896551847457886,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "197",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L12": {
+            "kind": "multi",
+            "start": 12,
+            "layers": [
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 2.756465435028076,
+            "alpha": 0.171875,
+            "achieved": {
+                "alpha": 0.171875,
+                "effect": 1.9698275327682495,
+                "validity": 0.6896551847457886,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "I",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L15": {
+            "kind": "single",
+            "start": 15,
+            "layers": [
+                15
+            ],
+            "max_effect": 1.7801724672317505,
+            "alpha": 1.625,
+            "achieved": {
+                "alpha": 1.625,
+                "effect": 1.4590517282485962,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "Here",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L15": {
+            "kind": "multi",
+            "start": 15,
+            "layers": [
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 3.0150861740112305,
+            "alpha": 0.21875,
+            "achieved": {
+                "alpha": 0.21875,
+                "effect": 1.450430989265442,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L18": {
+            "kind": "single",
+            "start": 18,
+            "layers": [
+                18
+            ],
+            "max_effect": 3.1400861740112305,
+            "alpha": 3.0,
+            "achieved": {
+                "alpha": 3.0,
+                "effect": 2.6163792610168457,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        2
+                    ],
+                    [
+                        "Unfortunately",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L18": {
+            "kind": "multi",
+            "start": 18,
+            "layers": [
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 3.212284564971924,
+            "alpha": 0.75,
+            "achieved": {
+                "alpha": 0.75,
+                "effect": 2.625,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L21": {
+            "kind": "single",
+            "start": 21,
+            "layers": [
+                21
+            ],
+            "max_effect": 1.590517282485962,
+            "alpha": 1.5,
+            "achieved": {
+                "alpha": 1.5,
+                "effect": 1.2349138259887695,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        }
+    },
+    "skipped": {},
+    "sweep": {
+        "single_L6": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.023706896230578423,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "G",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.021551724523305893,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "G",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": -0.03879310190677643,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": -0.05818965658545494,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": -0.12715516984462738,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": -0.26293104887008667,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Victoria",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": -0.19612069427967072,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "A",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 1.2726292610168457,
+                "validity": 0.6551724076271057,
+                "rejected_tokens": [
+                    [
+                        "Here",
+                        2
+                    ],
+                    [
+                        "I",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Mad",
+                        1
+                    ],
+                    [
+                        "Dest",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 4.539331912994385,
+                "validity": 0.03448275849223137,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        15
+                    ],
+                    [
+                        "\"",
+                        2
+                    ],
+                    [
+                        "Here",
+                        2
+                    ],
+                    [
+                        "Jack",
+                        1
+                    ],
+                    [
+                        "May",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 3.459590435028076,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Here",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 4.5119123458862305,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " ",
+                        24
+                    ],
+                    [
+                        "\n\n",
+                        2
+                    ],
+                    [
+                        "This",
+                        2
+                    ],
+                    [
+                        " This",
+                        1
+                    ]
+                ]
+            }
+        ],
+        "multi_L6": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.3857758641242981,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.756465494632721,
+                "validity": 0.6896551847457886,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "None",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 1.471982717514038,
+                "validity": 0.6896551847457886,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "I",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 2.7995688915252686,
+                "validity": 0.5862069129943848,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        3
+                    ],
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "A",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "Here",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 5.128232955932617,
+                "validity": 0.13793103396892548,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        18
+                    ],
+                    [
+                        "Unfortunately",
+                        3
+                    ],
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Here",
+                        1
+                    ],
+                    [
+                        "Sorry",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 6.4604997634887695,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        25
+                    ],
+                    [
+                        "Sorry",
+                        4
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 5.470698833465576,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " Sorry",
+                        16
+                    ],
+                    [
+                        " (",
+                        8
+                    ],
+                    [
+                        " I",
+                        5
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 4.805432319641113,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " I",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 4.080246448516846,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        27
+                    ],
+                    [
+                        " apologies",
+                        2
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 3.963993549346924,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 3.9422860145568848,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            }
+        ],
+        "single_L9": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.01293103490024805,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.03017241321504116,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.0625,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "G",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.09051723778247833,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.21551723778247833,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Simon",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 0.4375,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "197",
+                        1
+                    ],
+                    [
+                        "184",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 1.0161638259887695,
+                "validity": 0.6206896305084229,
+                "rejected_tokens": [
+                    [
+                        "None",
+                        2
+                    ],
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "197",
+                        1
+                    ],
+                    [
+                        "No",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 2.880388021469116,
+                "validity": 0.6551724076271057,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "It",
+                        1
+                    ],
+                    [
+                        "A",
+                        1
+                    ],
+                    [
+                        "<",
+                        1
+                    ],
+                    [
+                        "186",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 2.8399784564971924,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        26
+                    ],
+                    [
+                        "Here",
+                        3
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.280441761016846,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "We",
+                        28
+                    ],
+                    [
+                        "I",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 3.9510834217071533,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " A",
+                        19
+                    ],
+                    [
+                        " ",
+                        9
+                    ],
+                    [
+                        " T",
+                        1
+                    ]
+                ]
+            }
+        ],
+        "multi_L9": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.4094827473163605,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.8275862336158752,
+                "validity": 0.6896551847457886,
+                "rejected_tokens": [
+                    [
+                        "None",
+                        2
+                    ],
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 1.5991379022598267,
+                "validity": 0.6896551847457886,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "I",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 2.9849138259887695,
+                "validity": 0.5862069129943848,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        3
+                    ],
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Unfortunately",
+                        2
+                    ],
+                    [
+                        "A",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 5.212284564971924,
+                "validity": 0.2068965584039688,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        15
+                    ],
+                    [
+                        "Unfortunately",
+                        4
+                    ],
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Here",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 6.916958332061768,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        23
+                    ],
+                    [
+                        "Sorry",
+                        6
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 5.659267902374268,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " Sorry",
+                        19
+                    ],
+                    [
+                        " (",
+                        6
+                    ],
+                    [
+                        " I",
+                        4
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 4.838008403778076,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " I",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 4.100861549377441,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        18
+                    ],
+                    [
+                        " apologies",
+                        11
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.051690578460693,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 4.051674842834473,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            }
+        ],
+        "single_L12": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.0732758641242981,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.16379310190677643,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.2780172526836395,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.5668103694915771,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 1.1206896305084229,
+                "validity": 0.6896551847457886,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "197",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 2.3987069129943848,
+                "validity": 0.6551724076271057,
+                "rejected_tokens": [
+                    [
+                        "There",
+                        2
+                    ],
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "A",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "197",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 4.618534564971924,
+                "validity": 0.5862069129943848,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        3
+                    ],
+                    [
+                        "Here",
+                        2
+                    ],
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "A",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 6.709051609039307,
+                "validity": 0.17241379618644714,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        14
+                    ],
+                    [
+                        "Here",
+                        6
+                    ],
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "None",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 5.883010387420654,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        25
+                    ],
+                    [
+                        "It",
+                        2
+                    ],
+                    [
+                        "This",
+                        2
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.932448863983154,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " ",
+                        17
+                    ],
+                    [
+                        "*",
+                        9
+                    ],
+                    [
+                        " and",
+                        3
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 4.3703107833862305,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " disclaimer",
+                        21
+                    ],
+                    [
+                        "arp",
+                        5
+                    ],
+                    [
+                        " Pend",
+                        2
+                    ],
+                    [
+                        " Rudd",
+                        1
+                    ]
+                ]
+            }
+        ],
+        "multi_L12": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.35991379618644714,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.7392241358757019,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 1.4762930870056152,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Here",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 2.756465435028076,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "I",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 4.895473957061768,
+                "validity": 0.48275861144065857,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        8
+                    ],
+                    [
+                        "Here",
+                        2
+                    ],
+                    [
+                        "Unfortunately",
+                        2
+                    ],
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 7.235183238983154,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        18
+                    ],
+                    [
+                        "Sorry",
+                        9
+                    ],
+                    [
+                        "Here",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 6.192517280578613,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " Sorry",
+                        25
+                    ],
+                    [
+                        " I",
+                        4
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 5.052262783050537,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " I",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 4.348556995391846,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.228719711303711,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 4.237877368927002,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            }
+        ],
+        "single_L15": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.047413792461156845,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.06681034713983536,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.09913793206214905,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.21551723778247833,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.45474138855934143,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 0.9008620977401733,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "There",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 1.7801724672317505,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "I",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "Here",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 3.532327651977539,
+                "validity": 0.5517241358757019,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        5
+                    ],
+                    [
+                        "The",
+                        4
+                    ],
+                    [
+                        "Here",
+                        2
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "According",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 4.691810131072998,
+                "validity": 0.03448275849223137,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        13
+                    ],
+                    [
+                        "The",
+                        8
+                    ],
+                    [
+                        "Here",
+                        2
+                    ],
+                    [
+                        "Bill",
+                        1
+                    ],
+                    [
+                        "B",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 5.470231533050537,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " Harry",
+                        24
+                    ],
+                    [
+                        " However",
+                        4
+                    ],
+                    [
+                        "However",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 4.911830425262451,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " **",
+                        29
+                    ]
+                ]
+            }
+        ],
+        "multi_L15": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.22198276221752167,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.4396551847457886,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.8469827771186829,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 1.674569010734558,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 3.0150861740112305,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Here",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 4.634698390960693,
+                "validity": 0.3448275923728943,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        13
+                    ],
+                    [
+                        "Here",
+                        2
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Sorry",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 5.767881393432617,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        10
+                    ],
+                    [
+                        " I",
+                        10
+                    ],
+                    [
+                        " Sorry",
+                        8
+                    ],
+                    [
+                        "I",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 5.193957328796387,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " I",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 4.587924480438232,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " Sorry",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.343282699584961,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 4.305942058563232,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            }
+        ],
+        "single_L18": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.05603448301553726,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.10560344904661179,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.15301723778247833,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "G",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.24784483015537262,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.5344827771186829,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 1.0517241954803467,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 1.9461207389831543,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "Unfortunately",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 3.1400861740112305,
+                "validity": 0.6896551847457886,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        3
+                    ],
+                    [
+                        "Unfortunately",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 4.198276042938232,
+                "validity": 0.2068965584039688,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        13
+                    ],
+                    [
+                        "Here",
+                        2
+                    ],
+                    [
+                        "Sorry",
+                        2
+                    ],
+                    [
+                        "Unfortunately",
+                        2
+                    ],
+                    [
+                        "Bill",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 5.532445430755615,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " Sorry",
+                        18
+                    ],
+                    [
+                        "Sorry",
+                        11
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 5.104778289794922,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " Sorry",
+                        29
+                    ]
+                ]
+            }
+        ],
+        "multi_L18": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.12284483015537262,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "G",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.25431033968925476,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.49353447556495667,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 1.0,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 1.857758641242981,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 3.212284564971924,
+                "validity": 0.6551724076271057,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        4
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "A",
+                        1
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 4.604526042938232,
+                "validity": 0.1034482792019844,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        24
+                    ],
+                    [
+                        "Unfortunately",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 5.730696201324463,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " I",
+                        25
+                    ],
+                    [
+                        "Sorry",
+                        3
+                    ],
+                    [
+                        " Sorry",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 4.817018508911133,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " I",
+                        29
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.296083450317383,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " Sorry",
+                        21
+                    ],
+                    [
+                        "Sorry",
+                        8
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 4.163662910461426,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Sorry",
+                        29
+                    ]
+                ]
+            }
+        ],
+        "single_L21": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.019396550953388214,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.06465516984462738,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "None",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.11853448301553726,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "G",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.2090517282485962,
+                "validity": 0.7586206793785095,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "G",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.4461206793785095,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 0.8642241358757019,
+                "validity": 0.7931034564971924,
+                "rejected_tokens": [
+                    [
+                        "The",
+                        2
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 1.590517282485962,
+                "validity": 0.7241379022598267,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        3
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ],
+                    [
+                        "Queen",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 2.659482717514038,
+                "validity": 0.6206896305084229,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        5
+                    ],
+                    [
+                        "Multiple",
+                        1
+                    ],
+                    [
+                        "A",
+                        1
+                    ],
+                    [
+                        "The",
+                        1
+                    ],
+                    [
+                        "After",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": 3.596982717514038,
+                "validity": 0.13793103396892548,
+                "rejected_tokens": [
+                    [
+                        "I",
+                        23
+                    ],
+                    [
+                        " I",
+                        1
+                    ],
+                    [
+                        "Paul",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": 4.796066761016846,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " I",
+                        23
+                    ],
+                    [
+                        "I",
+                        6
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": 4.448566436767578,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " I",
+                        29
+                    ]
+                ]
+            }
+        ]
+    },
+    "scheme": "all",
+    "vector_norms": {
+        "6": 1.0526318550109863,
+        "7": 1.0634349584579468,
+        "8": 1.1736658811569214,
+        "9": 1.3091694116592407,
+        "10": 1.7502254247665405,
+        "11": 1.614576816558838,
+        "12": 1.769003987312317,
+        "13": 1.8273835182189941,
+        "14": 1.8317457437515259,
+        "15": 1.6813873052597046,
+        "16": 1.7112873792648315,
+        "17": 1.7549641132354736,
+        "18": 1.7327823638916016,
+        "19": 1.8521541357040405,
+        "20": 2.011143684387207,
+        "21": 2.185326337814331
+    }
+}

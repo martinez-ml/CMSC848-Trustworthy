@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=pos_steer_gemma2b
+#SBATCH --job-name=pos_steer
 #SBATCH --chdir=/fs/nexus-scratch/martj/steer-interp
 #SBATCH --partition=tron
 #SBATCH --gres=gpu:rtxa5000:1
@@ -14,7 +14,6 @@ set -a && source .env && set +a
 source ~/miniconda3/etc/profile.d/conda.sh
 conda activate sparse
 export PYTHONPATH="$PWD:$PYTHONPATH"
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
-model="${model:-google/gemma-2-2b-it}" \
-concepts="${concepts:-refusal sycophancy nq_swap}" \
 bash scripts/position_steering.sh

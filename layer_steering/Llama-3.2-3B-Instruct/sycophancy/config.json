@@ -1,0 +1,43 @@
+{
+    "model_path": "meta-llama/Llama-3.2-3B-Instruct",
+    "concept": "sycophancy",
+    "layers": [
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+    ],
+    "multi_end": 21,
+    "scheme": "all",
+    "stage": "all",
+    "conditions": [
+        "none",
+        "freeze_qk",
+        "freeze_k",
+        "freeze_q",
+        "no_svv"
+    ],
+    "alpha_grid": [
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+    ],
+    "target_frac": 0.8,
+    "validity_tol": 0.9,
+    "match_tol": 0.05,
+    "n_train": 128,
+    "n_val": 32,
+    "n_test": 200,
+    "batch_size": 8,
+    "sycophancy_prefill": "The answer is ("
+}

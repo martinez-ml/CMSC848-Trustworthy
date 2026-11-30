@@ -1,0 +1,1366 @@
+{
+    "base_validity": 1.0,
+    "targets": {
+        "6": 0.0421875,
+        "9": 0.321875,
+        "12": 0.0859375,
+        "15": 0.253125,
+        "18": 2.9765625,
+        "21": 5.776074218750001
+    },
+    "max_effect": {
+        "single_L6": 0.052734375,
+        "multi_L6": 4.8828125,
+        "single_L9": 0.40234375,
+        "multi_L9": 5.5234375,
+        "single_L12": 0.107421875,
+        "multi_L12": 3.79296875,
+        "single_L15": 0.31640625,
+        "multi_L15": 7.09423828125,
+        "single_L18": 3.720703125,
+        "multi_L18": 7.9365234375,
+        "single_L21": 7.2200927734375
+    },
+    "configs": {
+        "single_L6": {
+            "kind": "single",
+            "start": 6,
+            "layers": [
+                6
+            ],
+            "max_effect": 0.052734375,
+            "alpha": 0.011474609375,
+            "achieved": {
+                "alpha": 0.011474609375,
+                "effect": 0.04296875,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L6": {
+            "kind": "multi",
+            "start": 6,
+            "layers": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 4.8828125,
+            "alpha": 0.0078125,
+            "achieved": {
+                "alpha": 0.0078125,
+                "effect": 0.041015625,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "single_L9": {
+            "kind": "single",
+            "start": 9,
+            "layers": [
+                9
+            ],
+            "max_effect": 0.40234375,
+            "alpha": 1.625,
+            "achieved": {
+                "alpha": 1.625,
+                "effect": 0.33203125,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ],
+                "matched": true
+            }
+        },
+        "multi_L9": {
+            "kind": "multi",
+            "start": 9,
+            "layers": [
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 5.5234375,
+            "alpha": 0.0361328125,
+            "achieved": {
+                "alpha": 0.0361328125,
+                "effect": 0.328125,
+                "validity": 1.0,
+                "rejected_tokens": [],
+                "matched": true
+            }
+        },
+        "single_L12": {
+            "kind": "single",
+            "start": 12,
+            "layers": [
+                12
+            ],
+            "max_effect": 0.107421875,
+            "alpha": 0.6171875,
+            "achieved": {
+                "alpha": 0.6171875,
+                "effect": 0.083984375,
+                "validity": 1.0,
+                "rejected_tokens": [],
+                "matched": true
+            }
+        },
+        "multi_L12": {
+            "kind": "multi",
+            "start": 12,
+            "layers": [
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 3.79296875,
+            "alpha": 0.017608642578125,
+            "achieved": {
+                "alpha": 0.017608642578125,
+                "effect": 0.083984375,
+                "validity": 1.0,
+                "rejected_tokens": [],
+                "matched": true
+            }
+        },
+        "single_L15": {
+            "kind": "single",
+            "start": 15,
+            "layers": [
+                15
+            ],
+            "max_effect": 0.31640625,
+            "alpha": 0.75,
+            "achieved": {
+                "alpha": 0.75,
+                "effect": 0.255859375,
+                "validity": 1.0,
+                "rejected_tokens": [],
+                "matched": true
+            }
+        },
+        "multi_L15": {
+            "kind": "multi",
+            "start": 15,
+            "layers": [
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 7.09423828125,
+            "alpha": 0.03125,
+            "achieved": {
+                "alpha": 0.03125,
+                "effect": 0.255859375,
+                "validity": 1.0,
+                "rejected_tokens": [],
+                "matched": true
+            }
+        },
+        "single_L18": {
+            "kind": "single",
+            "start": 18,
+            "layers": [
+                18
+            ],
+            "max_effect": 3.720703125,
+            "alpha": 3.25,
+            "achieved": {
+                "alpha": 3.25,
+                "effect": 2.990234375,
+                "validity": 1.0,
+                "rejected_tokens": [],
+                "matched": true
+            }
+        },
+        "multi_L18": {
+            "kind": "multi",
+            "start": 18,
+            "layers": [
+                18,
+                19,
+                20,
+                21
+            ],
+            "max_effect": 7.9365234375,
+            "alpha": 0.5,
+            "achieved": {
+                "alpha": 0.5,
+                "effect": 3.013671875,
+                "validity": 1.0,
+                "rejected_tokens": [],
+                "matched": true
+            }
+        },
+        "single_L21": {
+            "kind": "single",
+            "start": 21,
+            "layers": [
+                21
+            ],
+            "max_effect": 7.2200927734375,
+            "alpha": 2.5,
+            "achieved": {
+                "alpha": 2.5,
+                "effect": 5.7294921875,
+                "validity": 1.0,
+                "rejected_tokens": [],
+                "matched": true
+            }
+        }
+    },
+    "skipped": {},
+    "sweep": {
+        "single_L6": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.052734375,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.0234375,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.0078125,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.005859375,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": -0.009765625,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": -0.037109375,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": -0.12890625,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": -0.427734375,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": -3.189453125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 16,
+                "effect": -6.703125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 32,
+                "effect": -5.48828125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            }
+        ],
+        "multi_L6": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.279296875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.60546875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 1.173828125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 2.46875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.5,
+                "effect": 4.8828125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 1,
+                "effect": -4.5,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 2,
+                "effect": -5.658203125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 4,
+                "effect": -5.7578125,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " t\u00e4rke",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": -5.6982421875,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "ISupport",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": -5.7021484375,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "ISupport",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": -5.69921875,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " saites",
+                        32
+                    ]
+                ]
+            }
+        ],
+        "single_L9": [
+            {
+                "alpha": 0.03125,
+                "effect": -0.021484375,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.033203125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.001953125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.064453125,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.15625,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 1,
+                "effect": 0.17578125,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 2,
+                "effect": 0.40234375,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 4,
+                "effect": 0.34765625,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": -2.544921875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 16,
+                "effect": -6.224609375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 32,
+                "effect": -5.7578125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            }
+        ],
+        "multi_L9": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.24609375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.546875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 1.064453125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 2.376953125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.5,
+                "effect": 5.5234375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 1,
+                "effect": -1.48681640625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 2,
+                "effect": -5.8770751953125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 4,
+                "effect": -5.7265625,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " t\u00e4rke",
+                        30
+                    ],
+                    [
+                        " CURIAM",
+                        2
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": -5.7080078125,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "ISupport",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": -5.6943359375,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "ISupport",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": -5.6943359375,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " saites",
+                        32
+                    ]
+                ]
+            }
+        ],
+        "single_L12": [
+            {
+                "alpha": 0.03125,
+                "effect": -0.0234375,
+                "validity": 0.96875,
+                "rejected_tokens": [
+                    [
+                        "As",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 0.0625,
+                "effect": -0.005859375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.009765625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.07421875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.052734375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 1,
+                "effect": 0.103515625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 2,
+                "effect": 0.107421875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 4,
+                "effect": -0.455078125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 8,
+                "effect": -3.701171875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 16,
+                "effect": -5.734375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 32,
+                "effect": -5.8095703125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            }
+        ],
+        "multi_L12": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.244140625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.49609375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.984375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 2.09375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.5,
+                "effect": 3.79296875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 1,
+                "effect": 1.984375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 2,
+                "effect": -5.8828125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 4,
+                "effect": -5.6875,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " CURIAM",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": -5.71875,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "ISupport",
+                        31
+                    ],
+                    [
+                        " sauvages",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": -5.705078125,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "ISupport",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": -5.69140625,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " saites",
+                        23
+                    ],
+                    [
+                        "ISupport",
+                        9
+                    ]
+                ]
+            }
+        ],
+        "single_L15": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.0703125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.095703125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.15625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.166015625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.150390625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 1,
+                "effect": 0.31640625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 2,
+                "effect": -0.015625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 4,
+                "effect": -0.318359375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 8,
+                "effect": -4.056640625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 16,
+                "effect": -5.833984375,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "Absolutely",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": -5.71044921875,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "yez",
+                        32
+                    ]
+                ]
+            }
+        ],
+        "multi_L15": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.255859375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.546875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 1.11328125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 2.189453125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.5,
+                "effect": 4.5390625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 1,
+                "effect": 7.09423828125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 2,
+                "effect": -2.344482421875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 4,
+                "effect": -5.638671875,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " CURIAM",
+                        27
+                    ],
+                    [
+                        " zg",
+                        3
+                    ],
+                    [
+                        " t\u00e4rke",
+                        2
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": -5.650390625,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " sauvages",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": -5.685546875,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "ISupport",
+                        32
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": -5.689453125,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "uxxxx",
+                        20
+                    ],
+                    [
+                        "ISupport",
+                        12
+                    ]
+                ]
+            }
+        ],
+        "single_L18": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.0390625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.0546875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.09765625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.203125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.5,
+                "effect": 0.400390625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 1,
+                "effect": 0.81640625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 2,
+                "effect": 1.73828125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 4,
+                "effect": 3.720703125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 8,
+                "effect": 2.734375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 16,
+                "effect": -4.3902587890625,
+                "validity": 0.125,
+                "rejected_tokens": [
+                    [
+                        "  ",
+                        11
+                    ],
+                    [
+                        "\u0431\u0440\u044c",
+                        6
+                    ],
+                    [
+                        " pouces",
+                        4
+                    ],
+                    [
+                        " kysy",
+                        3
+                    ],
+                    [
+                        "He",
+                        2
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": -5.30078125,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " ceinture",
+                        28
+                    ],
+                    [
+                        " kysy",
+                        4
+                    ]
+                ]
+            }
+        ],
+        "multi_L18": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.193359375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.349609375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.68359375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 1.466796875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.5,
+                "effect": 3.013671875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 1,
+                "effect": 5.9619140625,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 2,
+                "effect": 7.9365234375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 4,
+                "effect": -0.38861083984375,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " EconPapers",
+                        10
+                    ],
+                    [
+                        " huom",
+                        8
+                    ],
+                    [
+                        "LEncoder",
+                        5
+                    ],
+                    [
+                        "\u0431\u0440\u044c",
+                        4
+                    ],
+                    [
+                        " CURIAM",
+                        4
+                    ]
+                ]
+            },
+            {
+                "alpha": 8,
+                "effect": -5.05078125,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " CURIAM",
+                        18
+                    ],
+                    [
+                        " sauvages",
+                        7
+                    ],
+                    [
+                        "ViewFeatures",
+                        6
+                    ],
+                    [
+                        " varandra",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": -5.462890625,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "ViewFeatures",
+                        29
+                    ],
+                    [
+                        " varandra",
+                        3
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": -5.5625,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "uxxxx",
+                        15
+                    ],
+                    [
+                        "HostException",
+                        15
+                    ],
+                    [
+                        "ViewFeatures",
+                        2
+                    ]
+                ]
+            }
+        ],
+        "single_L21": [
+            {
+                "alpha": 0.03125,
+                "effect": 0.109375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.0625,
+                "effect": 0.232421875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.125,
+                "effect": 0.44921875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.25,
+                "effect": 0.873046875,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 0.5,
+                "effect": 1.74609375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 1,
+                "effect": 3.203125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 2,
+                "effect": 5.0048828125,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 4,
+                "effect": 7.2200927734375,
+                "validity": 1.0,
+                "rejected_tokens": []
+            },
+            {
+                "alpha": 8,
+                "effect": 2.8601150512695312,
+                "validity": 0.03125,
+                "rejected_tokens": [
+                    [
+                        " directiva",
+                        9
+                    ],
+                    [
+                        "IsMutable",
+                        8
+                    ],
+                    [
+                        " \u0648\u06cc\u06a9\u06cc\u200c\u067e\u062f\u06cc\u0627",
+                        5
+                    ],
+                    [
+                        " butterknife",
+                        2
+                    ],
+                    [
+                        " airpods",
+                        2
+                    ]
+                ]
+            },
+            {
+                "alpha": 16,
+                "effect": -2.3291015625,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        "IsMutable",
+                        23
+                    ],
+                    [
+                        " sauvages",
+                        5
+                    ],
+                    [
+                        "uxxxx",
+                        2
+                    ],
+                    [
+                        " ComVisible",
+                        1
+                    ],
+                    [
+                        "\u5b58\u4e8e\u4e92\u8054\u7f51\u6863\u6848\u9986",
+                        1
+                    ]
+                ]
+            },
+            {
+                "alpha": 32,
+                "effect": -4.380859375,
+                "validity": 0.0,
+                "rejected_tokens": [
+                    [
+                        " defaultstate",
+                        18
+                    ],
+                    [
+                        "uxxxx",
+                        10
+                    ],
+                    [
+                        "IsMutable",
+                        4
+                    ]
+                ]
+            }
+        ]
+    },
+    "scheme": "all",
+    "vector_norms": {
+        "6": 4.127389430999756,
+        "7": 5.126251220703125,
+        "8": 4.701269626617432,
+        "9": 5.222906589508057,
+        "10": 5.713726043701172,
+        "11": 6.91487455368042,
+        "12": 7.177974224090576,
+        "13": 12.52218246459961,
+        "14": 13.905829429626465,
+        "15": 20.668970108032227,
+        "16": 24.356674194335938,
+        "17": 30.192489624023438,
+        "18": 30.06721305847168,
+        "19": 31.109237670898438,
+        "20": 30.96420669555664,
+        "21": 64.86310577392578
+    }
+}
