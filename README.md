@@ -65,7 +65,7 @@ python svv_node.py --model_path meta-llama/Llama-3.2-3B-Instruct --learn_type di
 ### Position-Scheme Steering (QK vs. OV)
 When the steering vector is added at every position, each head's steering term is α · g · svv with gain g = Σ_j A_ij c_j, which depends on the attention pattern only through variation in the RMSNorm scales c_j. `position_steering.py` tests whether QK becomes causally important when the vector is added at a single position. It compares three schemes: `all` (every token), `single` (last user-content token) and `last` (final token). The steering coefficient is calibrated per scheme to a matched effect, then attention patterns, keys or queries are frozen to their unsteered values, or the svv is removed from the values, in every layer from the steering layer on.
 
-Concepts: `refusal` (uses the Difference-in-Means vector from the pipeline above, so run it first), `sycophancy` (CAA A/B questions, downloaded from GitHub) and `nq_swap` (NQ-Swap knowledge conflicts from the Hugging Face hub, requires `datasets`). Each metric is read at the first response token, so every condition is a single forward pass.
+Concepts: `refusal` (uses the Difference-in-Means vector from the pipeline above, so run it first), `sycophancy` (CAA A/B questions, downloaded from GitHub; the answer is prefilled with `(` for Gemma and with `The answer is (` for other models, see `utils/concept_utils.py`) and `nq_swap` (NQ-Swap knowledge conflicts from the Hugging Face hub, requires `datasets`). Each metric is read at the first response token, so every condition is a single forward pass.
 ```
 python position_steering.py --model_path google/gemma-2-2b-it --concept sycophancy --stage all
 ```
@@ -73,7 +73,15 @@ To run all concepts and the analysis (paired bootstrap of pathway shares, hypoth
 ```
 model=google/gemma-2-2b-it layer=15 bash scripts/position_steering.sh
 ```
-Results are saved to `position_steering/<model>/`.
+Results are saved to `position_steering/<model>/`. The batch size defaults to 8, and to 1 for `nq_swap`. A concept that fails does not stop the others, and a scheme that cannot be steered is skipped.
+
+### Layer Steering (One Layer vs. Many)
+`layer_steering.py` tests whether QK matters more when the vector is added at one layer than at several. For each start layer L it compares `single_L` (layer L only) with `multi_L` (every layer from L through `--multi_end`, by default the largest swept layer). Each layer uses its own Difference-in-Means vector, computed by the script (including for refusal, so the pipeline above is not needed), and every token is steered unless `--scheme` says otherwise. The two settings of a pair are calibrated to the same effect, and the interventions above are applied to every layer from L on. The hypothesis, per start layer, is that freezing attention patterns removes more of the effect under `single_L` than under `multi_L`.
+```
+model=google/gemma-2-2b-it bash scripts/layer_steering.sh
+model=google/gemma-2-2b-it concepts=refusal layers="9 12 15 18" multi_end=20 bash scripts/layer_steering.sh
+```
+On the cluster, submit `run_layer_steering.sh` with `sbatch`. Results, including `analysis.json` and `layer_shares.png`, are saved to `layer_steering/<model>/`. Later vectors have fewer attention layers after them, which alone can lower the QK share of `multi_L`, so read the pair tests together with how the single-layer share changes with depth. Settings with different start layers are not matched to each other.
 
 ### Citing this work
 If you find this work useful in your research, consider citing our paper:

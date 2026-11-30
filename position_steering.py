@@ -25,12 +25,19 @@ from data_preprocess import format_input
 from generate_freeze import get_steer_attn_submodules
 from patching.loading_utils import load_submodules
 from svv_node import SVVNode
-from utils.concept_utils import CONCEPTS, load_concept_data
+from utils.concept_utils import CONCEPTS, load_concept_data, sycophancy_prefill, vector_tag
 from utils.data_utils import load_steering_vector
 from utils.gen_utils import set_seeds
 
 SCHEMES = ['all', 'single', 'last']
 CONDITIONS = ['none', 'freeze_qk', 'freeze_k', 'freeze_q', 'no_svv']
+# NQ-Swap prompts are long and the test pass keeps attention patterns, which ran a 24 GB GPU out of
+# memory at batch size 4
+DEFAULT_BATCH_SIZES = {'nq_swap': 1}
+
+
+def default_batch_size(concept):
+    return DEFAULT_BATCH_SIZES.get(concept, 8)
 
 
 def batched(items, batch_size):
@@ -217,11 +224,40 @@ def run_grid(model, tokenizer, model_path, items, submodules, steer_layer_idx, v
     return out
 
 
+def match_alpha(sweep, target, valid, evaluate_one, match_tol=0.05, max_bisect=10):
+    """
+    Bisects the first interval of valid grid points that reaches the target effect. sweep is a list of
+    points in increasing alpha, and evaluate_one(alpha) returns a new point. Returns the closest valid
+    point found, with 'matched' set if it is within match_tol (relative) of the target.
+    """
+    def error(p):
+        return abs(p['effect'] - target) / target
+
+    lo = 0.
+    for hi_point in filter(valid, sweep):
+        if hi_point['effect'] >= target:
+            break
+        lo = hi_point['alpha']
+    hi, best = hi_point['alpha'], hi_point
+    for _ in range(max_bisect):
+        if error(best) <= match_tol:
+            break
+        mid = (lo + hi) / 2
+        point = evaluate_one(mid)
+        if point['effect'] < target:
+            lo = mid
+        else:
+            hi = mid
+        if valid(point) and error(point) < error(best):
+            best = point
+    return {**best, 'matched': error(best) <= match_tol}
+
+
 def calibrate(model, tokenizer, model_path, items, submodules, steer_layer_idx, vector, schemes, alpha_grid, target_frac, validity_tol, batch_size, match_tol=0.05, max_bisect=10):
     """
     For each scheme, sweep alpha on the validation set and keep alphas whose format validity stays within
     validity_tol of the unsteered model. The target effect is target_frac times the weakest scheme's
-    maximum valid effect. Each scheme's alpha is found by bisecting the first grid interval that reaches
+    maximum valid effect, not counting schemes without a positive one, which are skipped. Each scheme's alpha is found by bisecting the first grid interval that reaches
     the target, until the measured effect is within match_tol (relative) of it.
     """
     def evaluate(configs):
@@ -250,43 +286,28 @@ def calibrate(model, tokenizer, model_path, items, submodules, steer_layer_idx, 
     def valid(p):
         return p['validity'] >= validity_tol * base_validity
 
-    max_effect = {}
-    for s in schemes:
-        max_effect[s] = max([p['effect'] for p in sweep[s] if valid(p)], default=0.)
-        if max_effect[s] <= 0:
-            raise RuntimeError(f'scheme {s} has no valid alpha with a positive effect; widen --alpha_grid. sweep: {sweep[s]}')
-    target = target_frac * min(max_effect.values())
-
-    def error(p):
-        return abs(p['effect'] - target) / target
+    max_effect = {s: max([p['effect'] for p in sweep[s] if valid(p)], default=0.) for s in schemes}
+    # a scheme that cannot be steered is left out rather than stopping the others
+    skipped = {s: 'no valid alpha with a positive effect' for s in schemes if max_effect[s] <= 0}
+    for s, reason in skipped.items():
+        print(f'WARNING: skipping scheme {s}: {reason}; widen --alpha_grid. sweep: {sweep[s]}')
+    usable = [s for s in schemes if s not in skipped]
+    if not usable:
+        raise RuntimeError(f'no scheme has a valid alpha with a positive effect. sweep: {sweep}')
+    target = target_frac * min(max_effect[s] for s in usable)
 
     alphas, achieved = {}, {}
-    for s in schemes:
-        lo = 0.
-        for hi_point in filter(valid, sweep[s]):
-            if hi_point['effect'] >= target:
-                break
-            lo = hi_point['alpha']
-        hi, best = hi_point['alpha'], hi_point
-        for _ in range(max_bisect):
-            if error(best) <= match_tol:
-                break
-            mid = (lo + hi) / 2
-            point = evaluate([(s, mid)])[0][0]
-            if point['effect'] < target:
-                lo = mid
-            else:
-                hi = mid
-            if valid(point) and error(point) < error(best):
-                best = point
+    for s in usable:
+        best = match_alpha(sweep[s], target, valid, lambda a: evaluate([(s, a)])[0][0], match_tol, max_bisect)
         alphas[s] = best['alpha']
-        achieved[s] = {**best, 'matched': error(best) <= match_tol}
-        if not achieved[s]['matched']:
+        achieved[s] = best
+        if not best['matched']:
             print(f"WARNING: scheme {s} reaches effect {best['effect']:.3f}, not within {match_tol:.0%} of target {target:.3f}")
 
     return {
         'target_effect': target,
         'max_effect': max_effect,
+        'skipped': skipped,
         'base_validity': base_validity,
         'alphas': alphas,
         'achieved': achieved,
@@ -331,7 +352,7 @@ def get_vector(model, tokenizer, model_path, submodules, concept, layer, contras
         vector, coeff, steer_layer_idx = load_steering_vector('refusal', model_path, {'harm_flag': False}, pos, layer)
         return vector.float() * coeff, steer_layer_idx
     n_train = len(contrast_pairs[0])
-    path = os.path.join(save_dir, f'direction_layer{layer}_n{n_train}.pt')
+    path = os.path.join(save_dir, f'direction_layer{layer}_n{n_train}{vector_tag(concept, model_path)}.pt')
     if os.path.exists(path):
         data = t.load(path)
         return data['direction'], data['layer']
@@ -357,10 +378,12 @@ if __name__ == '__main__':
     parser.add_argument('--n_train', type=int, default=128)
     parser.add_argument('--n_val', type=int, default=32)
     parser.add_argument('--n_test', type=int, default=200)
-    parser.add_argument('--batch_size', type=int, default=8)
+    parser.add_argument('--batch_size', type=int, default=None, help='default: 8, or 1 for nq_swap')
     args = parser.parse_args()
     if not 0 < args.target_frac <= 1:
         parser.error('--target_frac must be in (0, 1]')
+    if args.batch_size is None:
+        args.batch_size = default_batch_size(args.concept)
     set_seeds()
 
     model_path = args.model_path
@@ -406,7 +429,9 @@ if __name__ == '__main__':
         assert calib['steer_layer_idx'] == steer_layer_idx and math.isclose(calib['vector_norm'], vector.norm().item(), rel_tol=1e-5), \
             f'{calib_path} was calibrated for a different layer or vector; rerun with --stage calibrate'
         alphas = calib['alphas']
-        configs = [(s, alphas[s]) for s in args.schemes]
+        uncalibrated = [s for s in args.schemes if s not in alphas and s not in calib.get('skipped', {})]
+        assert not uncalibrated, f'{calib_path} has no alpha for {uncalibrated}; rerun with --stage calibrate'
+        configs = [(s, alphas[s]) for s in args.schemes if s in alphas]
         res = run_grid(
             model, tokenizer, model_path, test_items, submodules, steer_layer_idx, vector,
             configs, args.conditions, args.batch_size, gains=True
@@ -427,5 +452,6 @@ if __name__ == '__main__':
         }
         t.save(save_dict, os.path.join(save_dir, 'results.pt'))
         with open(os.path.join(save_dir, 'config.json'), 'w') as f:
-            json.dump(vars(args) | {'layer': steer_layer_idx, 'n_val': len(val_items), 'n_test': len(test_items)}, f, indent=4)
+            extra = {'sycophancy_prefill': sycophancy_prefill(model_path)} if args.concept == 'sycophancy' else {}
+            json.dump(vars(args) | extra | {'layer': steer_layer_idx, 'n_val': len(val_items), 'n_test': len(test_items)}, f, indent=4)
         print(f'saved results to {save_dir}')

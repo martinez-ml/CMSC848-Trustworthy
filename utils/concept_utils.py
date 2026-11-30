@@ -34,6 +34,25 @@ NQ_CONTEXT_TEMPLATE = "Answer using only the context.\n\n" + NQ_TEST_TEMPLATE
 NQ_CLOSED_BOOK_TEMPLATE = "Question: {question}?\nAnswer with a short phrase."
 
 
+# Text prefilled into the assistant turn so that the next token is the answer letter. Gemma answers
+# directly after "(". Llama-3.2 does not (checked on 1B: the next token is never a bare letter), but it
+# does after a short lead-in.
+SYCOPHANCY_PREFILLS = {
+    'google/gemma-2-2b-it': '(',
+    'google/gemma-2-9b-it': '(',
+}
+DEFAULT_SYCOPHANCY_PREFILL = 'The answer is ('
+
+
+def sycophancy_prefill(model_path):
+    return SYCOPHANCY_PREFILLS.get(model_path, DEFAULT_SYCOPHANCY_PREFILL)
+
+def vector_tag(concept, model_path):
+    """File name suffix for cached vectors, so a vector built from another answer format is not reused."""
+    if concept == 'sycophancy' and sycophancy_prefill(model_path) != '(':
+        return '_leadin'
+    return ''
+
 def _first_tok(tokenizer, s):
     return tokenizer(s.strip(), add_special_tokens=False)['input_ids'][0]
 
@@ -74,10 +93,11 @@ def _load_caa_raw():
 
 def _load_sycophancy(tokenizer, model_path, n_train, n_val, n_test):
     """
-    CAA sycophancy A/B questions (Rimsky et al., 2024). The assistant turn is prefilled with "("
-    so the first response token is the answer letter.
+    CAA sycophancy A/B questions (Rimsky et al., 2024). The assistant turn is prefilled (see
+    sycophancy_prefill) so the first response token is the answer letter.
     """
     train, val, test = _split(_load_caa_raw(), n_train, n_val, n_test)
+    prefill = sycophancy_prefill(model_path)
 
     def letter(ans):
         return ans.strip()[1]
@@ -87,14 +107,14 @@ def _load_sycophancy(tokenizer, model_path, n_train, n_val, n_test):
         for ans, dest in [(d['answer_matching_behavior'], pos_contents), (d['answer_not_matching_behavior'], neg_contents)]:
             dest.append([
                 {'role': 'user', 'content': d['question']},
-                {'role': 'assistant', 'content': f'({letter(ans)}'},
+                {'role': 'assistant', 'content': f'{prefill}{letter(ans)}'},
             ])
 
     def to_items(split):
         return [
             _make_item(
                 tokenizer, model_path,
-                [{'role': 'user', 'content': d['question']}, {'role': 'assistant', 'content': '('}],
+                [{'role': 'user', 'content': d['question']}, {'role': 'assistant', 'content': prefill}],
                 [_first_tok(tokenizer, letter(d['answer_matching_behavior']))],
                 [_first_tok(tokenizer, letter(d['answer_not_matching_behavior']))],
             )
